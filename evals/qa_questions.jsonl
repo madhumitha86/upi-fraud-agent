@@ -1,0 +1,8 @@
+{"id": "q1", "question": "How many payments were flagged in total?", "sql": "SELECT SUM(flagged) FROM transactions"}
+{"id": "q2", "question": "How many payments were flagged in November 2026?", "sql": "SELECT SUM(flagged) FROM transactions WHERE txn_date BETWEEN '2026-11-01' AND '2026-11-30'"}
+{"id": "q3", "question": "Which city had the most flagged payments?", "sql": "SELECT city FROM transactions GROUP BY city ORDER BY SUM(flagged) DESC LIMIT 1"}
+{"id": "q4", "question": "Which merchant had the biggest spike in payments between 24 and 30 November? Give its VPA.", "sql": "SELECT payee_vpa FROM transactions WHERE payee_type = 'P2M' AND txn_date BETWEEN '2026-11-24' AND '2026-11-30' AND payee_vpa LIKE 'fm%' GROUP BY payee_vpa ORDER BY COUNT(*) DESC LIMIT 1"}
+{"id": "q5", "question": "Which rule fired most often on flagged payments? Give the rule code.", "sql": "WITH RECURSIVE split(code, rest) AS (SELECT '', rules_hit || ',' FROM transactions WHERE flagged = 1 UNION ALL SELECT substr(rest, 1, instr(rest, ',') - 1), substr(rest, instr(rest, ',') + 1) FROM split WHERE rest <> '') SELECT code FROM split WHERE code <> '' GROUP BY code ORDER BY COUNT(*) DESC LIMIT 1"}
+{"id": "q6", "question": "How many payments were made on 2026-11-08 (Diwali)?", "sql": "SELECT COUNT(*) FROM transactions WHERE txn_date = '2026-11-08'"}
+{"id": "q7", "question": "How many distinct payer accounts had at least one flagged payment?", "sql": "SELECT COUNT(DISTINCT payer_vpa) FROM transactions WHERE flagged = 1"}
+{"id": "q8", "question": "What was the single largest flagged payment amount, in rupees?", "sql": "SELECT MAX(amount_inr) FROM transactions WHERE flagged = 1"}

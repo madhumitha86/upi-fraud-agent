@@ -1,0 +1,4 @@
+detector,threshold,precision,recall,f1,tp,fp,fn,incident_recall
+Rules only,0.8,0.992,0.83,0.903,823,7,169,1.0
+Anomaly model only,0.9955,0.558,0.434,0.489,431,341,561,0.989
+Combined (rules + model),0.48,0.971,0.863,0.914,856,26,136,1.0

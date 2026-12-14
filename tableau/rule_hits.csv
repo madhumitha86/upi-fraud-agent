@@ -1,0 +1,1580 @@
+txn_id,date,hour,city,amount_inr,rule_code,rule
+T0054820,2026-10-01,1,Jaipur,1499.0,MERCHANT_SPIKE,New merchant spike
+T0054835,2026-10-01,2,Bengaluru,3999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0054835,2026-10-01,2,Bengaluru,3999.0,MERCHANT_SPIKE,New merchant spike
+T0054845,2026-10-01,2,Ahmedabad,4999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0054845,2026-10-01,2,Ahmedabad,4999.0,MERCHANT_SPIKE,New merchant spike
+T0054910,2026-10-01,6,Jaipur,3999.0,MERCHANT_SPIKE,New merchant spike
+T0054929,2026-10-01,7,Jaipur,2499.0,MERCHANT_SPIKE,New merchant spike
+T0054962,2026-10-01,8,Mumbai,2499.0,MERCHANT_SPIKE,New merchant spike
+T0054974,2026-10-01,8,Indore,4999.0,MERCHANT_SPIKE,New merchant spike
+T0055121,2026-10-01,10,Pune,1499.0,MERCHANT_SPIKE,New merchant spike
+T0055630,2026-10-01,13,Hyderabad,14191.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0055630,2026-10-01,13,Hyderabad,14191.0,COLLECT_NEW_PAYEE,Collect request from stranger
+T0057081,2026-10-01,21,Kochi,1499.0,MERCHANT_SPIKE,New merchant spike
+T0057162,2026-10-01,23,Mumbai,999.0,MERCHANT_SPIKE,New merchant spike
+T0057220,2026-10-02,0,Jaipur,1999.0,MERCHANT_SPIKE,New merchant spike
+T0057231,2026-10-02,1,Chennai,2499.0,MERCHANT_SPIKE,New merchant spike
+T0057265,2026-10-02,2,Jaipur,3999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0057265,2026-10-02,2,Jaipur,3999.0,MERCHANT_SPIKE,New merchant spike
+T0057437,2026-10-02,9,Ahmedabad,4999.0,MERCHANT_SPIKE,New merchant spike
+T0057466,2026-10-02,9,Delhi,1999.0,MERCHANT_SPIKE,New merchant spike
+T0057498,2026-10-02,9,Mumbai,3999.0,MERCHANT_SPIKE,New merchant spike
+T0057587,2026-10-02,10,Bengaluru,3999.0,MERCHANT_SPIKE,New merchant spike
+T0057669,2026-10-02,11,Hyderabad,1999.0,MERCHANT_SPIKE,New merchant spike
+T0057688,2026-10-02,11,Kochi,3999.0,MERCHANT_SPIKE,New merchant spike
+T0057861,2026-10-02,12,Ahmedabad,2499.0,MERCHANT_SPIKE,New merchant spike
+T0057980,2026-10-02,12,Lucknow,2499.0,MERCHANT_SPIKE,New merchant spike
+T0058125,2026-10-02,13,Delhi,1999.0,MERCHANT_SPIKE,New merchant spike
+T0058686,2026-10-02,15,Pune,10932.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0058686,2026-10-02,15,Pune,10932.0,COLLECT_NEW_PAYEE,Collect request from stranger
+T0058888,2026-10-02,16,Ahmedabad,9999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0058888,2026-10-02,16,Ahmedabad,9999.0,COLLECT_NEW_PAYEE,Collect request from stranger
+T0059071,2026-10-02,17,Lucknow,1999.0,MERCHANT_SPIKE,New merchant spike
+T0059093,2026-10-02,17,Ahmedabad,999.0,MERCHANT_SPIKE,New merchant spike
+T0059235,2026-10-02,18,Bengaluru,2499.0,MERCHANT_SPIKE,New merchant spike
+T0059325,2026-10-02,19,Pune,2499.0,MERCHANT_SPIKE,New merchant spike
+T0059339,2026-10-02,19,Lucknow,999.0,MERCHANT_SPIKE,New merchant spike
+T0059478,2026-10-02,21,Delhi,3999.0,MERCHANT_SPIKE,New merchant spike
+T0059573,2026-10-02,23,Hyderabad,3999.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0059573,2026-10-02,23,Hyderabad,3999.0,MERCHANT_SPIKE,New merchant spike
+T0059618,2026-10-03,0,Hyderabad,2499.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0059618,2026-10-03,0,Hyderabad,2499.0,MERCHANT_SPIKE,New merchant spike
+T0059625,2026-10-03,1,Kochi,999.0,MERCHANT_SPIKE,New merchant spike
+T0059632,2026-10-03,1,Hyderabad,3999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0059632,2026-10-03,1,Hyderabad,3999.0,MERCHANT_SPIKE,New merchant spike
+T0059652,2026-10-03,3,Kochi,4999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0059652,2026-10-03,3,Kochi,4999.0,MERCHANT_SPIKE,New merchant spike
+T0059662,2026-10-03,4,Ahmedabad,1499.0,MERCHANT_SPIKE,New merchant spike
+T0059664,2026-10-03,4,Kochi,4999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0059664,2026-10-03,4,Kochi,4999.0,MERCHANT_SPIKE,New merchant spike
+T0059668,2026-10-03,5,Kolkata,4999.0,MERCHANT_SPIKE,New merchant spike
+T0059693,2026-10-03,6,Jaipur,1999.0,MERCHANT_SPIKE,New merchant spike
+T0059714,2026-10-03,7,Kochi,999.0,MERCHANT_SPIKE,New merchant spike
+T0059822,2026-10-03,9,Hyderabad,4999.0,MERCHANT_SPIKE,New merchant spike
+T0059991,2026-10-03,11,Chennai,3999.0,MERCHANT_SPIKE,New merchant spike
+T0060096,2026-10-03,12,Kolkata,1999.0,MERCHANT_SPIKE,New merchant spike
+T0060100,2026-10-03,12,Jaipur,2499.0,MERCHANT_SPIKE,New merchant spike
+T0060110,2026-10-03,12,Delhi,2499.0,MERCHANT_SPIKE,New merchant spike
+T0060432,2026-10-03,14,Bengaluru,1999.0,MERCHANT_SPIKE,New merchant spike
+T0061399,2026-10-04,1,Jaipur,9999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0061399,2026-10-04,1,Jaipur,9999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0061399,2026-10-04,1,Jaipur,9999.0,COLLECT_NEW_PAYEE,Collect request from stranger
+T0061415,2026-10-04,3,Delhi,9999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0061415,2026-10-04,3,Delhi,9999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0061415,2026-10-04,3,Delhi,9999.0,COLLECT_NEW_PAYEE,Collect request from stranger
+T0061417,2026-10-04,4,Delhi,9999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0061417,2026-10-04,4,Delhi,9999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0061748,2026-10-04,11,Lucknow,13000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0061748,2026-10-04,11,Lucknow,13000.0,MULE_INFLOW,Many new senders
+T0061780,2026-10-04,12,Kochi,7000.0,MULE_INFLOW,Many new senders
+T0061819,2026-10-04,12,Jaipur,9000.0,MULE_INFLOW,Many new senders
+T0061871,2026-10-04,12,Chennai,7000.0,MULE_INFLOW,Many new senders
+T0061894,2026-10-04,12,Pune,7000.0,MULE_INFLOW,Many new senders
+T0061990,2026-10-04,13,Mumbai,2000.0,MULE_INFLOW,Many new senders
+T0062016,2026-10-04,13,Jaipur,9000.0,MULE_INFLOW,Many new senders
+T0062072,2026-10-04,13,Ahmedabad,12000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0062072,2026-10-04,13,Ahmedabad,12000.0,MULE_INFLOW,Many new senders
+T0062092,2026-10-04,14,Indore,11000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0062092,2026-10-04,14,Indore,11000.0,MULE_INFLOW,Many new senders
+T0062159,2026-10-04,14,Mumbai,22000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0062159,2026-10-04,14,Mumbai,22000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0062159,2026-10-04,14,Mumbai,22000.0,MULE_PASSTHROUGH,"Money in, money out"
+T0062169,2026-10-04,14,Mumbai,25000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0062178,2026-10-04,14,Mumbai,22000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0062195,2026-10-04,14,Mumbai,22000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0063098,2026-10-05,5,Kochi,28999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0063098,2026-10-05,5,Kochi,28999.0,TEST_THEN_BIG,"Test payment, then large"
+T0063316,2026-10-05,10,Chennai,14000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0063316,2026-10-05,10,Chennai,14000.0,MULE_INFLOW,Many new senders
+T0063353,2026-10-05,10,Bengaluru,7000.0,MULE_INFLOW,Many new senders
+T0063403,2026-10-05,11,Kolkata,10000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0063403,2026-10-05,11,Kolkata,10000.0,MULE_INFLOW,Many new senders
+T0063477,2026-10-05,11,Pune,44000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0063477,2026-10-05,11,Pune,44000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0063477,2026-10-05,11,Pune,44000.0,MULE_PASSTHROUGH,"Money in, money out"
+T0063494,2026-10-05,12,Pune,18000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0063968,2026-10-05,15,Ahmedabad,4999.0,MERCHANT_SPIKE,New merchant spike
+T0064346,2026-10-05,17,Chennai,2499.0,MERCHANT_SPIKE,New merchant spike
+T0064368,2026-10-05,17,Lucknow,1499.0,MERCHANT_SPIKE,New merchant spike
+T0064561,2026-10-05,18,Ahmedabad,999.0,MERCHANT_SPIKE,New merchant spike
+T0064635,2026-10-05,19,Delhi,999.0,MERCHANT_SPIKE,New merchant spike
+T0064833,2026-10-06,0,Kolkata,10740.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0064833,2026-10-06,0,Kolkata,10740.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0064833,2026-10-06,0,Kolkata,10740.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0064833,2026-10-06,0,Kolkata,10740.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0064834,2026-10-06,0,Kolkata,44433.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0064834,2026-10-06,0,Kolkata,44433.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0064834,2026-10-06,0,Kolkata,44433.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0064835,2026-10-06,0,Kolkata,13921.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0064835,2026-10-06,0,Kolkata,13921.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0064835,2026-10-06,0,Kolkata,13921.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0064836,2026-10-06,0,Kolkata,37671.0,VELOCITY,Payment burst
+T0064836,2026-10-06,0,Kolkata,37671.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0064836,2026-10-06,0,Kolkata,37671.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0064836,2026-10-06,0,Kolkata,37671.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0064838,2026-10-06,0,Kolkata,30077.0,VELOCITY,Payment burst
+T0064838,2026-10-06,0,Kolkata,30077.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0064838,2026-10-06,0,Kolkata,30077.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0064838,2026-10-06,0,Kolkata,30077.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0064838,2026-10-06,0,Kolkata,30077.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0064839,2026-10-06,0,Kolkata,34211.0,VELOCITY,Payment burst
+T0064839,2026-10-06,0,Kolkata,34211.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0064839,2026-10-06,0,Kolkata,34211.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0064839,2026-10-06,0,Kolkata,34211.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0064855,2026-10-06,1,Lucknow,2499.0,MERCHANT_SPIKE,New merchant spike
+T0064882,2026-10-06,4,Lucknow,1999.0,MERCHANT_SPIKE,New merchant spike
+T0064892,2026-10-06,5,Kochi,4999.0,MERCHANT_SPIKE,New merchant spike
+T0064894,2026-10-06,5,Mumbai,4999.0,MERCHANT_SPIKE,New merchant spike
+T0064895,2026-10-06,5,Hyderabad,999.0,MERCHANT_SPIKE,New merchant spike
+T0064961,2026-10-06,8,Delhi,4999.0,MERCHANT_SPIKE,New merchant spike
+T0064992,2026-10-06,8,Jaipur,999.0,MERCHANT_SPIKE,New merchant spike
+T0065013,2026-10-06,9,Jaipur,1499.0,MERCHANT_SPIKE,New merchant spike
+T0065105,2026-10-06,10,Lucknow,3999.0,MERCHANT_SPIKE,New merchant spike
+T0065141,2026-10-06,10,Kochi,1499.0,MERCHANT_SPIKE,New merchant spike
+T0065332,2026-10-06,12,Kochi,3999.0,MERCHANT_SPIKE,New merchant spike
+T0065399,2026-10-06,12,Pune,4999.0,MERCHANT_SPIKE,New merchant spike
+T0065426,2026-10-06,13,Kochi,999.0,MERCHANT_SPIKE,New merchant spike
+T0065621,2026-10-06,14,Mumbai,1999.0,MERCHANT_SPIKE,New merchant spike
+T0065761,2026-10-06,14,Pune,2499.0,MERCHANT_SPIKE,New merchant spike
+T0065926,2026-10-06,16,Mumbai,1499.0,MERCHANT_SPIKE,New merchant spike
+T0065948,2026-10-06,16,Pune,10000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0065948,2026-10-06,16,Pune,10000.0,MULE_INFLOW,Many new senders
+T0065981,2026-10-06,16,Jaipur,8000.0,MULE_INFLOW,Many new senders
+T0066018,2026-10-06,16,Indore,9000.0,MULE_INFLOW,Many new senders
+T0066073,2026-10-06,16,Hyderabad,12000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0066073,2026-10-06,16,Hyderabad,12000.0,MULE_INFLOW,Many new senders
+T0066119,2026-10-06,17,Kolkata,10000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0066119,2026-10-06,17,Kolkata,10000.0,MULE_INFLOW,Many new senders
+T0066207,2026-10-06,17,Bengaluru,42000.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0066207,2026-10-06,17,Bengaluru,42000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0066207,2026-10-06,17,Bengaluru,42000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0066207,2026-10-06,17,Bengaluru,42000.0,MULE_PASSTHROUGH,"Money in, money out"
+T0066218,2026-10-06,17,Bengaluru,30000.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0066218,2026-10-06,17,Bengaluru,30000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0066359,2026-10-06,19,Kochi,4999.0,MERCHANT_SPIKE,New merchant spike
+T0066495,2026-10-06,20,Jaipur,1999.0,MERCHANT_SPIKE,New merchant spike
+T0066500,2026-10-06,21,Kolkata,1999.0,MERCHANT_SPIKE,New merchant spike
+T0066548,2026-10-06,22,Indore,2499.0,MERCHANT_SPIKE,New merchant spike
+T0066634,2026-10-07,1,Lucknow,1999.0,MERCHANT_SPIKE,New merchant spike
+T0066666,2026-10-07,2,Pune,2499.0,MERCHANT_SPIKE,New merchant spike
+T0066671,2026-10-07,3,Kolkata,999.0,MERCHANT_SPIKE,New merchant spike
+T0066770,2026-10-07,8,Kochi,11928.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0067965,2026-10-07,17,Delhi,12000.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0067965,2026-10-07,17,Delhi,12000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0068073,2026-10-07,18,Hyderabad,13000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0068073,2026-10-07,18,Hyderabad,13000.0,MULE_INFLOW,Many new senders
+T0068101,2026-10-07,18,Pune,10000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0068101,2026-10-07,18,Pune,10000.0,MULE_INFLOW,Many new senders
+T0068133,2026-10-07,18,Chennai,4000.0,MULE_INFLOW,Many new senders
+T0068177,2026-10-07,19,Ahmedabad,10000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0068177,2026-10-07,19,Ahmedabad,10000.0,MULE_INFLOW,Many new senders
+T0068218,2026-10-07,19,Bengaluru,4000.0,MULE_INFLOW,Many new senders
+T0068260,2026-10-07,20,Pune,7000.0,MULE_INFLOW,Many new senders
+T0068287,2026-10-07,21,Chennai,5000.0,MULE_INFLOW,Many new senders
+T0068304,2026-10-07,21,Kochi,39000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0068304,2026-10-07,21,Kochi,39000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0068304,2026-10-07,21,Kochi,39000.0,MULE_PASSTHROUGH,"Money in, money out"
+T0068307,2026-10-07,21,Kochi,31000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0068310,2026-10-07,21,Kochi,8000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0068394,2026-10-08,0,Lucknow,20734.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0068394,2026-10-08,0,Lucknow,20734.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0068394,2026-10-08,0,Lucknow,20734.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0068394,2026-10-08,0,Lucknow,20734.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0068395,2026-10-08,0,Lucknow,38188.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0068395,2026-10-08,0,Lucknow,38188.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0068395,2026-10-08,0,Lucknow,38188.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0068398,2026-10-08,0,Lucknow,5129.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0068398,2026-10-08,0,Lucknow,5129.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0068398,2026-10-08,0,Lucknow,5129.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0068399,2026-10-08,0,Lucknow,32295.0,VELOCITY,Payment burst
+T0068399,2026-10-08,0,Lucknow,32295.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0068399,2026-10-08,0,Lucknow,32295.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0068399,2026-10-08,0,Lucknow,32295.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0068400,2026-10-08,0,Lucknow,48249.0,VELOCITY,Payment burst
+T0068400,2026-10-08,0,Lucknow,48249.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0068400,2026-10-08,0,Lucknow,48249.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0068400,2026-10-08,0,Lucknow,48249.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0070197,2026-10-09,1,Mumbai,13544.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0070197,2026-10-09,1,Mumbai,13544.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0070197,2026-10-09,1,Mumbai,13544.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0070197,2026-10-09,1,Mumbai,13544.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0070199,2026-10-09,1,Mumbai,12607.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0070199,2026-10-09,1,Mumbai,12607.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0070199,2026-10-09,1,Mumbai,12607.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0070200,2026-10-09,1,Mumbai,46818.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0070200,2026-10-09,1,Mumbai,46818.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0070200,2026-10-09,1,Mumbai,46818.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0070204,2026-10-09,1,Bengaluru,10081.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0070204,2026-10-09,1,Bengaluru,10081.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0070204,2026-10-09,1,Bengaluru,10081.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0070204,2026-10-09,1,Bengaluru,10081.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0070204,2026-10-09,1,Bengaluru,10081.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0070205,2026-10-09,1,Bengaluru,20368.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0070205,2026-10-09,1,Bengaluru,20368.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0070205,2026-10-09,1,Bengaluru,20368.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0070205,2026-10-09,1,Bengaluru,20368.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0070206,2026-10-09,1,Bengaluru,40682.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0070206,2026-10-09,1,Bengaluru,40682.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0070206,2026-10-09,1,Bengaluru,40682.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0070206,2026-10-09,1,Bengaluru,40682.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0070207,2026-10-09,1,Bengaluru,43127.0,VELOCITY,Payment burst
+T0070207,2026-10-09,1,Bengaluru,43127.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0070207,2026-10-09,1,Bengaluru,43127.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0070207,2026-10-09,1,Bengaluru,43127.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0070207,2026-10-09,1,Bengaluru,43127.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0070209,2026-10-09,1,Bengaluru,18176.0,VELOCITY,Payment burst
+T0070209,2026-10-09,1,Bengaluru,18176.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0070209,2026-10-09,1,Bengaluru,18176.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0070211,2026-10-09,1,Bengaluru,25052.0,VELOCITY,Payment burst
+T0070211,2026-10-09,1,Bengaluru,25052.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0070211,2026-10-09,1,Bengaluru,25052.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0072533,2026-10-10,13,Chennai,3999.0,MERCHANT_SPIKE,New merchant spike
+T0072724,2026-10-10,14,Chennai,1499.0,MERCHANT_SPIKE,New merchant spike
+T0073244,2026-10-10,17,Lucknow,1499.0,MERCHANT_SPIKE,New merchant spike
+T0073439,2026-10-10,18,Kochi,3999.0,MERCHANT_SPIKE,New merchant spike
+T0073620,2026-10-10,22,Pune,1499.0,MERCHANT_SPIKE,New merchant spike
+T0073676,2026-10-11,0,Mumbai,3999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0073676,2026-10-11,0,Mumbai,3999.0,MERCHANT_SPIKE,New merchant spike
+T0073695,2026-10-11,1,Hyderabad,999.0,MERCHANT_SPIKE,New merchant spike
+T0073701,2026-10-11,1,Pune,15717.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0073701,2026-10-11,1,Pune,15717.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0073701,2026-10-11,1,Pune,15717.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0073701,2026-10-11,1,Pune,15717.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0073701,2026-10-11,1,Pune,15717.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0073703,2026-10-11,1,Pune,11999.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0073703,2026-10-11,1,Pune,11999.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0073703,2026-10-11,1,Pune,11999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0073703,2026-10-11,1,Pune,11999.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0073703,2026-10-11,1,Pune,11999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0073704,2026-10-11,2,Pune,37151.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0073704,2026-10-11,2,Pune,37151.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0073704,2026-10-11,2,Pune,37151.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0073704,2026-10-11,2,Pune,37151.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0073704,2026-10-11,2,Pune,37151.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0073705,2026-10-11,2,Pune,23213.0,VELOCITY,Payment burst
+T0073705,2026-10-11,2,Pune,23213.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0073705,2026-10-11,2,Pune,23213.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0073705,2026-10-11,2,Pune,23213.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0073705,2026-10-11,2,Pune,23213.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0073711,2026-10-11,2,Jaipur,3993.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0073711,2026-10-11,2,Jaipur,3993.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0073713,2026-10-11,2,Indore,2499.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0073713,2026-10-11,2,Indore,2499.0,MERCHANT_SPIKE,New merchant spike
+T0073732,2026-10-11,3,Chennai,4999.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0073732,2026-10-11,3,Chennai,4999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0073786,2026-10-11,6,Bengaluru,999.0,MERCHANT_SPIKE,New merchant spike
+T0073823,2026-10-11,8,Pune,2499.0,MERCHANT_SPIKE,New merchant spike
+T0073829,2026-10-11,8,Lucknow,1999.0,MERCHANT_SPIKE,New merchant spike
+T0073846,2026-10-11,8,Indore,999.0,MERCHANT_SPIKE,New merchant spike
+T0073901,2026-10-11,9,Jaipur,1999.0,MERCHANT_SPIKE,New merchant spike
+T0073994,2026-10-11,10,Jaipur,999.0,MERCHANT_SPIKE,New merchant spike
+T0074011,2026-10-11,11,Kolkata,1999.0,MERCHANT_SPIKE,New merchant spike
+T0074018,2026-10-11,11,Kolkata,3999.0,MERCHANT_SPIKE,New merchant spike
+T0074258,2026-10-11,12,Kochi,3999.0,MERCHANT_SPIKE,New merchant spike
+T0074364,2026-10-11,13,Kochi,2499.0,MERCHANT_SPIKE,New merchant spike
+T0074444,2026-10-11,14,Pune,2499.0,MERCHANT_SPIKE,New merchant spike
+T0074612,2026-10-11,15,Kolkata,2499.0,MERCHANT_SPIKE,New merchant spike
+T0074818,2026-10-11,16,Pune,1999.0,MERCHANT_SPIKE,New merchant spike
+T0074861,2026-10-11,16,Indore,3999.0,MERCHANT_SPIKE,New merchant spike
+T0074933,2026-10-11,16,Bengaluru,4999.0,MERCHANT_SPIKE,New merchant spike
+T0074975,2026-10-11,17,Kochi,1999.0,MERCHANT_SPIKE,New merchant spike
+T0074991,2026-10-11,17,Mumbai,3999.0,MERCHANT_SPIKE,New merchant spike
+T0075102,2026-10-11,18,Indore,3999.0,MERCHANT_SPIKE,New merchant spike
+T0075230,2026-10-11,19,Pune,2499.0,MERCHANT_SPIKE,New merchant spike
+T0075349,2026-10-11,21,Lucknow,3999.0,MERCHANT_SPIKE,New merchant spike
+T0075364,2026-10-11,21,Pune,3999.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0075364,2026-10-11,21,Pune,3999.0,MERCHANT_SPIKE,New merchant spike
+T0075409,2026-10-11,23,Lucknow,3999.0,MERCHANT_SPIKE,New merchant spike
+T0075413,2026-10-11,23,Pune,1999.0,MERCHANT_SPIKE,New merchant spike
+T0075478,2026-10-12,3,Delhi,1999.0,MERCHANT_SPIKE,New merchant spike
+T0075481,2026-10-12,3,Chennai,2499.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0075481,2026-10-12,3,Chennai,2499.0,MERCHANT_SPIKE,New merchant spike
+T0075489,2026-10-12,3,Bengaluru,19058.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0075489,2026-10-12,3,Bengaluru,19058.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0075489,2026-10-12,3,Bengaluru,19058.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0075489,2026-10-12,3,Bengaluru,19058.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0075490,2026-10-12,3,Bengaluru,38790.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0075490,2026-10-12,3,Bengaluru,38790.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0075490,2026-10-12,3,Bengaluru,38790.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0075490,2026-10-12,3,Bengaluru,38790.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0075491,2026-10-12,3,Bengaluru,41088.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0075491,2026-10-12,3,Bengaluru,41088.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0075491,2026-10-12,3,Bengaluru,41088.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0075492,2026-10-12,3,Bengaluru,5529.0,VELOCITY,Payment burst
+T0075492,2026-10-12,3,Bengaluru,5529.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0075492,2026-10-12,3,Bengaluru,5529.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0075492,2026-10-12,3,Bengaluru,5529.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0075493,2026-10-12,4,Bengaluru,29247.0,VELOCITY,Payment burst
+T0075493,2026-10-12,4,Bengaluru,29247.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0075493,2026-10-12,4,Bengaluru,29247.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0075493,2026-10-12,4,Bengaluru,29247.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0075495,2026-10-12,4,Bengaluru,41804.0,VELOCITY,Payment burst
+T0075495,2026-10-12,4,Bengaluru,41804.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0075495,2026-10-12,4,Bengaluru,41804.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0075495,2026-10-12,4,Bengaluru,41804.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0075556,2026-10-12,7,Kolkata,2499.0,MERCHANT_SPIKE,New merchant spike
+T0075567,2026-10-12,7,Lucknow,2499.0,MERCHANT_SPIKE,New merchant spike
+T0075577,2026-10-12,8,Hyderabad,2499.0,MERCHANT_SPIKE,New merchant spike
+T0075599,2026-10-12,8,Ahmedabad,999.0,MERCHANT_SPIKE,New merchant spike
+T0075885,2026-10-12,11,Lucknow,1499.0,MERCHANT_SPIKE,New merchant spike
+T0076008,2026-10-12,12,Kochi,4999.0,MERCHANT_SPIKE,New merchant spike
+T0076276,2026-10-12,14,Kochi,2499.0,MERCHANT_SPIKE,New merchant spike
+T0076871,2026-10-12,18,Pune,3999.0,MERCHANT_SPIKE,New merchant spike
+T0076963,2026-10-12,19,Mumbai,999.0,MERCHANT_SPIKE,New merchant spike
+T0077023,2026-10-12,19,Kolkata,3999.0,MERCHANT_SPIKE,New merchant spike
+T0077069,2026-10-12,20,Jaipur,1999.0,MERCHANT_SPIKE,New merchant spike
+T0077077,2026-10-12,20,Mumbai,24999.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0077077,2026-10-12,20,Mumbai,24999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0077077,2026-10-12,20,Mumbai,24999.0,COLLECT_NEW_PAYEE,Collect request from stranger
+T0077088,2026-10-12,20,Mumbai,9999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0077121,2026-10-12,20,Hyderabad,3999.0,MERCHANT_SPIKE,New merchant spike
+T0077187,2026-10-12,21,Hyderabad,18731.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0077187,2026-10-12,21,Hyderabad,18731.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0077187,2026-10-12,21,Hyderabad,18731.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0077187,2026-10-12,21,Hyderabad,18731.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0077188,2026-10-12,21,Hyderabad,17823.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0077188,2026-10-12,21,Hyderabad,17823.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0077188,2026-10-12,21,Hyderabad,17823.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0077189,2026-10-12,21,Hyderabad,11802.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0077189,2026-10-12,21,Hyderabad,11802.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0077189,2026-10-12,21,Hyderabad,11802.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0077189,2026-10-12,21,Hyderabad,11802.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0077190,2026-10-12,21,Hyderabad,32471.0,VELOCITY,Payment burst
+T0077190,2026-10-12,21,Hyderabad,32471.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0077190,2026-10-12,21,Hyderabad,32471.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0077190,2026-10-12,21,Hyderabad,32471.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0077193,2026-10-12,21,Hyderabad,47590.0,VELOCITY,Payment burst
+T0077193,2026-10-12,21,Hyderabad,47590.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0077193,2026-10-12,21,Hyderabad,47590.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0077193,2026-10-12,21,Hyderabad,47590.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0077193,2026-10-12,21,Hyderabad,47590.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0077195,2026-10-12,21,Hyderabad,27070.0,VELOCITY,Payment burst
+T0077195,2026-10-12,21,Hyderabad,27070.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0077195,2026-10-12,21,Hyderabad,27070.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0077195,2026-10-12,21,Hyderabad,27070.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0077197,2026-10-12,21,Hyderabad,11848.0,VELOCITY,Payment burst
+T0077197,2026-10-12,21,Hyderabad,11848.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0077197,2026-10-12,21,Hyderabad,11848.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0077197,2026-10-12,21,Hyderabad,11848.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0077199,2026-10-12,21,Hyderabad,17378.0,VELOCITY,Payment burst
+T0077199,2026-10-12,21,Hyderabad,17378.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0077199,2026-10-12,21,Hyderabad,17378.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0077199,2026-10-12,21,Hyderabad,17378.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0077228,2026-10-12,22,Kolkata,999.0,MERCHANT_SPIKE,New merchant spike
+T0077249,2026-10-12,23,Bengaluru,3999.0,MERCHANT_SPIKE,New merchant spike
+T0077338,2026-10-13,2,Chennai,5000.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0077338,2026-10-13,2,Chennai,5000.0,MULE_INFLOW,Many new senders
+T0077339,2026-10-13,2,Jaipur,3000.0,MULE_INFLOW,Many new senders
+T0077342,2026-10-13,3,Chennai,9000.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0077342,2026-10-13,3,Chennai,9000.0,MULE_INFLOW,Many new senders
+T0077344,2026-10-13,3,Ahmedabad,12000.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0077344,2026-10-13,3,Ahmedabad,12000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0077344,2026-10-13,3,Ahmedabad,12000.0,MULE_INFLOW,Many new senders
+T0077349,2026-10-13,3,Ahmedabad,12000.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0077349,2026-10-13,3,Ahmedabad,12000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0077349,2026-10-13,3,Ahmedabad,12000.0,MULE_INFLOW,Many new senders
+T0077355,2026-10-13,4,Pune,12000.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0077355,2026-10-13,4,Pune,12000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0077355,2026-10-13,4,Pune,12000.0,MULE_INFLOW,Many new senders
+T0077360,2026-10-13,4,Hyderabad,20000.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0077360,2026-10-13,4,Hyderabad,20000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0077360,2026-10-13,4,Hyderabad,20000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0077360,2026-10-13,4,Hyderabad,20000.0,MULE_PASSTHROUGH,"Money in, money out"
+T0077362,2026-10-13,4,Hyderabad,48000.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0077362,2026-10-13,4,Hyderabad,48000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0077363,2026-10-13,4,Hyderabad,9000.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0077363,2026-10-13,4,Hyderabad,9000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0077863,2026-10-13,12,Pune,4000.0,MULE_INFLOW,Many new senders
+T0077919,2026-10-13,12,Lucknow,13000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0077919,2026-10-13,12,Lucknow,13000.0,MULE_INFLOW,Many new senders
+T0077958,2026-10-13,13,Jaipur,4000.0,MULE_INFLOW,Many new senders
+T0078054,2026-10-13,13,Delhi,5000.0,MULE_INFLOW,Many new senders
+T0078106,2026-10-13,14,Hyderabad,6000.0,MULE_INFLOW,Many new senders
+T0078201,2026-10-13,14,Indore,11000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0078201,2026-10-13,14,Indore,11000.0,MULE_INFLOW,Many new senders
+T0078265,2026-10-13,14,Indore,8000.0,MULE_INFLOW,Many new senders
+T0078290,2026-10-13,15,Pune,35000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0078290,2026-10-13,15,Pune,35000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0078290,2026-10-13,15,Pune,35000.0,MULE_PASSTHROUGH,"Money in, money out"
+T0078293,2026-10-13,15,Pune,40000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0078993,2026-10-13,20,Kolkata,49999.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0078993,2026-10-13,20,Kolkata,49999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0078993,2026-10-13,20,Kolkata,49999.0,COLLECT_NEW_PAYEE,Collect request from stranger
+T0079004,2026-10-13,20,Kolkata,2999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0079188,2026-10-14,5,Lucknow,1558.0,MULE_INFLOW,Many new senders
+T0079198,2026-10-14,6,Ahmedabad,1130.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0079330,2026-10-14,9,Bengaluru,22999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0079330,2026-10-14,9,Bengaluru,22999.0,TEST_THEN_BIG,"Test payment, then large"
+T0080858,2026-10-14,22,Jaipur,1499.0,MERCHANT_SPIKE,New merchant spike
+T0080941,2026-10-15,0,Bengaluru,2499.0,MERCHANT_SPIKE,New merchant spike
+T0080963,2026-10-15,1,Kochi,1499.0,MERCHANT_SPIKE,New merchant spike
+T0080996,2026-10-15,5,Hyderabad,1999.0,MERCHANT_SPIKE,New merchant spike
+T0081018,2026-10-15,6,Delhi,1999.0,MERCHANT_SPIKE,New merchant spike
+T0081020,2026-10-15,6,Kolkata,2499.0,MERCHANT_SPIKE,New merchant spike
+T0081024,2026-10-15,6,Kochi,4999.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0081024,2026-10-15,6,Kochi,4999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0081024,2026-10-15,6,Kochi,4999.0,COLLECT_NEW_PAYEE,Collect request from stranger
+T0081032,2026-10-15,6,Kochi,4999.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0081032,2026-10-15,6,Kochi,4999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0081043,2026-10-15,7,Bengaluru,3999.0,MERCHANT_SPIKE,New merchant spike
+T0081046,2026-10-15,7,Delhi,1999.0,MERCHANT_SPIKE,New merchant spike
+T0081210,2026-10-15,10,Mumbai,1499.0,MERCHANT_SPIKE,New merchant spike
+T0081295,2026-10-15,11,Jaipur,1499.0,MERCHANT_SPIKE,New merchant spike
+T0081315,2026-10-15,11,Delhi,1499.0,MERCHANT_SPIKE,New merchant spike
+T0081528,2026-10-15,13,Mumbai,1999.0,MERCHANT_SPIKE,New merchant spike
+T0081725,2026-10-15,14,Hyderabad,2499.0,MERCHANT_SPIKE,New merchant spike
+T0081779,2026-10-15,14,Lucknow,1499.0,MERCHANT_SPIKE,New merchant spike
+T0081780,2026-10-15,14,Kochi,2499.0,MERCHANT_SPIKE,New merchant spike
+T0082066,2026-10-15,16,Jaipur,3999.0,MERCHANT_SPIKE,New merchant spike
+T0082083,2026-10-15,16,Ahmedabad,999.0,MERCHANT_SPIKE,New merchant spike
+T0082182,2026-10-15,17,Ahmedabad,3999.0,MERCHANT_SPIKE,New merchant spike
+T0082416,2026-10-15,18,Ahmedabad,999.0,MERCHANT_SPIKE,New merchant spike
+T0082576,2026-10-15,20,Kolkata,1999.0,MERCHANT_SPIKE,New merchant spike
+T0082585,2026-10-15,21,Kochi,1499.0,MERCHANT_SPIKE,New merchant spike
+T0082609,2026-10-15,21,Hyderabad,1999.0,MERCHANT_SPIKE,New merchant spike
+T0082638,2026-10-15,22,Pune,2499.0,MERCHANT_SPIKE,New merchant spike
+T0082644,2026-10-15,22,Kolkata,3999.0,MERCHANT_SPIKE,New merchant spike
+T0082665,2026-10-15,22,Pune,2499.0,MERCHANT_SPIKE,New merchant spike
+T0082670,2026-10-15,22,Ahmedabad,4999.0,MERCHANT_SPIKE,New merchant spike
+T0082677,2026-10-15,23,Kochi,1499.0,MERCHANT_SPIKE,New merchant spike
+T0082695,2026-10-15,23,Indore,3999.0,MERCHANT_SPIKE,New merchant spike
+T0082697,2026-10-15,23,Lucknow,4999.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0082697,2026-10-15,23,Lucknow,4999.0,MERCHANT_SPIKE,New merchant spike
+T0082727,2026-10-16,0,Indore,999.0,MERCHANT_SPIKE,New merchant spike
+T0082745,2026-10-16,1,Kochi,1999.0,MERCHANT_SPIKE,New merchant spike
+T0082748,2026-10-16,1,Lucknow,1999.0,MERCHANT_SPIKE,New merchant spike
+T0082749,2026-10-16,1,Lucknow,1499.0,MERCHANT_SPIKE,New merchant spike
+T0082757,2026-10-16,1,Lucknow,1999.0,MERCHANT_SPIKE,New merchant spike
+T0082759,2026-10-16,1,Chennai,1499.0,MERCHANT_SPIKE,New merchant spike
+T0082765,2026-10-16,2,Bengaluru,1999.0,MERCHANT_SPIKE,New merchant spike
+T0082767,2026-10-16,2,Bengaluru,3999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0082767,2026-10-16,2,Bengaluru,3999.0,MERCHANT_SPIKE,New merchant spike
+T0082773,2026-10-16,2,Jaipur,1999.0,MERCHANT_SPIKE,New merchant spike
+T0082785,2026-10-16,3,Jaipur,1999.0,MERCHANT_SPIKE,New merchant spike
+T0082787,2026-10-16,3,Mumbai,3999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0082787,2026-10-16,3,Mumbai,3999.0,MERCHANT_SPIKE,New merchant spike
+T0082790,2026-10-16,4,Bengaluru,1499.0,MERCHANT_SPIKE,New merchant spike
+T0082791,2026-10-16,4,Pune,999.0,MERCHANT_SPIKE,New merchant spike
+T0082795,2026-10-16,4,Lucknow,3999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0082795,2026-10-16,4,Lucknow,3999.0,MERCHANT_SPIKE,New merchant spike
+T0082800,2026-10-16,5,Delhi,999.0,MERCHANT_SPIKE,New merchant spike
+T0082831,2026-10-16,6,Kolkata,1999.0,MERCHANT_SPIKE,New merchant spike
+T0082863,2026-10-16,8,Bengaluru,2499.0,MERCHANT_SPIKE,New merchant spike
+T0082891,2026-10-16,8,Lucknow,999.0,MERCHANT_SPIKE,New merchant spike
+T0082920,2026-10-16,9,Jaipur,4999.0,MERCHANT_SPIKE,New merchant spike
+T0082984,2026-10-16,10,Indore,1499.0,MERCHANT_SPIKE,New merchant spike
+T0082993,2026-10-16,10,Pune,999.0,MERCHANT_SPIKE,New merchant spike
+T0083005,2026-10-16,10,Delhi,1499.0,MERCHANT_SPIKE,New merchant spike
+T0083008,2026-10-16,10,Kolkata,2499.0,MERCHANT_SPIKE,New merchant spike
+T0083092,2026-10-16,11,Bengaluru,3999.0,MERCHANT_SPIKE,New merchant spike
+T0083095,2026-10-16,11,Kochi,4999.0,MERCHANT_SPIKE,New merchant spike
+T0083123,2026-10-16,11,Pune,2499.0,MERCHANT_SPIKE,New merchant spike
+T0083130,2026-10-16,11,Hyderabad,2499.0,MERCHANT_SPIKE,New merchant spike
+T0083211,2026-10-16,12,Kolkata,999.0,MERCHANT_SPIKE,New merchant spike
+T0083223,2026-10-16,12,Bengaluru,999.0,MERCHANT_SPIKE,New merchant spike
+T0083303,2026-10-16,12,Chennai,4999.0,MERCHANT_SPIKE,New merchant spike
+T0083402,2026-10-16,13,Mumbai,4999.0,MERCHANT_SPIKE,New merchant spike
+T0083426,2026-10-16,13,Pune,4999.0,MERCHANT_SPIKE,New merchant spike
+T0083435,2026-10-16,13,Jaipur,4999.0,MERCHANT_SPIKE,New merchant spike
+T0083484,2026-10-16,13,Delhi,4999.0,MERCHANT_SPIKE,New merchant spike
+T0083591,2026-10-16,14,Lucknow,3999.0,MERCHANT_SPIKE,New merchant spike
+T0083702,2026-10-16,15,Bengaluru,3999.0,MERCHANT_SPIKE,New merchant spike
+T0083844,2026-10-16,16,Hyderabad,4999.0,MERCHANT_SPIKE,New merchant spike
+T0083880,2026-10-16,16,Bengaluru,2499.0,MERCHANT_SPIKE,New merchant spike
+T0083926,2026-10-16,16,Hyderabad,2499.0,MERCHANT_SPIKE,New merchant spike
+T0083976,2026-10-16,16,Lucknow,4999.0,MERCHANT_SPIKE,New merchant spike
+T0083983,2026-10-16,17,Kolkata,2499.0,MERCHANT_SPIKE,New merchant spike
+T0084027,2026-10-16,17,Kolkata,3999.0,MERCHANT_SPIKE,New merchant spike
+T0084036,2026-10-16,17,Hyderabad,999.0,MERCHANT_SPIKE,New merchant spike
+T0084044,2026-10-16,17,Jaipur,2499.0,MERCHANT_SPIKE,New merchant spike
+T0084142,2026-10-16,17,Jaipur,999.0,MERCHANT_SPIKE,New merchant spike
+T0084274,2026-10-16,19,Hyderabad,2499.0,MERCHANT_SPIKE,New merchant spike
+T0084309,2026-10-16,19,Ahmedabad,1499.0,MERCHANT_SPIKE,New merchant spike
+T0084425,2026-10-16,21,Jaipur,4999.0,MERCHANT_SPIKE,New merchant spike
+T0084431,2026-10-16,21,Mumbai,999.0,MERCHANT_SPIKE,New merchant spike
+T0084468,2026-10-16,22,Mumbai,3999.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0084468,2026-10-16,22,Mumbai,3999.0,MERCHANT_SPIKE,New merchant spike
+T0084489,2026-10-16,22,Delhi,1999.0,MERCHANT_SPIKE,New merchant spike
+T0084516,2026-10-16,23,Pune,999.0,MERCHANT_SPIKE,New merchant spike
+T0084545,2026-10-17,0,Pune,1499.0,MERCHANT_SPIKE,New merchant spike
+T0084548,2026-10-17,0,Ahmedabad,2499.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0084548,2026-10-17,0,Ahmedabad,2499.0,MERCHANT_SPIKE,New merchant spike
+T0084551,2026-10-17,1,Chennai,1999.0,MERCHANT_SPIKE,New merchant spike
+T0084568,2026-10-17,1,Jaipur,4999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0084568,2026-10-17,1,Jaipur,4999.0,MERCHANT_SPIKE,New merchant spike
+T0084571,2026-10-17,1,Delhi,999.0,MERCHANT_SPIKE,New merchant spike
+T0084596,2026-10-17,3,Kolkata,1499.0,MERCHANT_SPIKE,New merchant spike
+T0084610,2026-10-17,3,Lucknow,3999.0,MERCHANT_SPIKE,New merchant spike
+T0084613,2026-10-17,4,Kochi,4999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0084613,2026-10-17,4,Kochi,4999.0,MERCHANT_SPIKE,New merchant spike
+T0084614,2026-10-17,4,Delhi,5343.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0084614,2026-10-17,4,Delhi,5343.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0084614,2026-10-17,4,Delhi,5343.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0084614,2026-10-17,4,Delhi,5343.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0084615,2026-10-17,4,Delhi,5611.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0084615,2026-10-17,4,Delhi,5611.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0084615,2026-10-17,4,Delhi,5611.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0084615,2026-10-17,4,Delhi,5611.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0084617,2026-10-17,4,Delhi,16539.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0084617,2026-10-17,4,Delhi,16539.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0084617,2026-10-17,4,Delhi,16539.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0084617,2026-10-17,4,Delhi,16539.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0084618,2026-10-17,4,Delhi,999.0,MERCHANT_SPIKE,New merchant spike
+T0084619,2026-10-17,4,Delhi,10648.0,VELOCITY,Payment burst
+T0084619,2026-10-17,4,Delhi,10648.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0084619,2026-10-17,4,Delhi,10648.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0084619,2026-10-17,4,Delhi,10648.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0084619,2026-10-17,4,Delhi,10648.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0084621,2026-10-17,4,Delhi,37876.0,VELOCITY,Payment burst
+T0084621,2026-10-17,4,Delhi,37876.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0084621,2026-10-17,4,Delhi,37876.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0084621,2026-10-17,4,Delhi,37876.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0084621,2026-10-17,4,Delhi,37876.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0084621,2026-10-17,4,Delhi,37876.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0084622,2026-10-17,4,Delhi,16431.0,VELOCITY,Payment burst
+T0084622,2026-10-17,4,Delhi,16431.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0084622,2026-10-17,4,Delhi,16431.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0084622,2026-10-17,4,Delhi,16431.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0084622,2026-10-17,4,Delhi,16431.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0084623,2026-10-17,4,Delhi,42719.0,VELOCITY,Payment burst
+T0084623,2026-10-17,4,Delhi,42719.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0084623,2026-10-17,4,Delhi,42719.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0084623,2026-10-17,4,Delhi,42719.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0084623,2026-10-17,4,Delhi,42719.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0084624,2026-10-17,4,Delhi,46096.0,VELOCITY,Payment burst
+T0084624,2026-10-17,4,Delhi,46096.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0084624,2026-10-17,4,Delhi,46096.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0084624,2026-10-17,4,Delhi,46096.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0084624,2026-10-17,4,Delhi,46096.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0084625,2026-10-17,4,Delhi,8803.0,VELOCITY,Payment burst
+T0084625,2026-10-17,4,Delhi,8803.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0084625,2026-10-17,4,Delhi,8803.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0084625,2026-10-17,4,Delhi,8803.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0084625,2026-10-17,4,Delhi,8803.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0084640,2026-10-17,5,Hyderabad,3999.0,MERCHANT_SPIKE,New merchant spike
+T0084643,2026-10-17,5,Kochi,1999.0,MERCHANT_SPIKE,New merchant spike
+T0084704,2026-10-17,7,Kochi,3999.0,MERCHANT_SPIKE,New merchant spike
+T0084727,2026-10-17,8,Chennai,2499.0,MERCHANT_SPIKE,New merchant spike
+T0084758,2026-10-17,9,Delhi,999.0,MERCHANT_SPIKE,New merchant spike
+T0084766,2026-10-17,9,Mumbai,1499.0,MERCHANT_SPIKE,New merchant spike
+T0084819,2026-10-17,10,Kolkata,4999.0,MERCHANT_SPIKE,New merchant spike
+T0084857,2026-10-17,10,Kolkata,1999.0,MERCHANT_SPIKE,New merchant spike
+T0084871,2026-10-17,10,Chennai,1999.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0084871,2026-10-17,10,Chennai,1999.0,MERCHANT_SPIKE,New merchant spike
+T0084912,2026-10-17,11,Kolkata,4999.0,MERCHANT_SPIKE,New merchant spike
+T0084970,2026-10-17,11,Pune,4999.0,MERCHANT_SPIKE,New merchant spike
+T0085062,2026-10-17,12,Delhi,3999.0,MERCHANT_SPIKE,New merchant spike
+T0085089,2026-10-17,12,Lucknow,3999.0,MERCHANT_SPIKE,New merchant spike
+T0085187,2026-10-17,13,Indore,1499.0,MERCHANT_SPIKE,New merchant spike
+T0085267,2026-10-17,13,Hyderabad,4999.0,MERCHANT_SPIKE,New merchant spike
+T0085281,2026-10-17,13,Indore,2499.0,MERCHANT_SPIKE,New merchant spike
+T0085309,2026-10-17,14,Hyderabad,2499.0,MERCHANT_SPIKE,New merchant spike
+T0085339,2026-10-17,14,Kolkata,24999.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0085339,2026-10-17,14,Kolkata,24999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0085339,2026-10-17,14,Kolkata,24999.0,COLLECT_NEW_PAYEE,Collect request from stranger
+T0085363,2026-10-17,14,Kolkata,24999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0085474,2026-10-17,15,Indore,999.0,MERCHANT_SPIKE,New merchant spike
+T0085539,2026-10-17,15,Bengaluru,4999.0,MERCHANT_SPIKE,New merchant spike
+T0085726,2026-10-17,16,Mumbai,13101.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0085726,2026-10-17,16,Mumbai,13101.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0085726,2026-10-17,16,Mumbai,13101.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0085736,2026-10-17,16,Mumbai,32841.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0085736,2026-10-17,16,Mumbai,32841.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0085742,2026-10-17,16,Mumbai,32580.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0085742,2026-10-17,16,Mumbai,32580.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0085744,2026-10-17,16,Mumbai,46231.0,VELOCITY,Payment burst
+T0085744,2026-10-17,16,Mumbai,46231.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0085744,2026-10-17,16,Mumbai,46231.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0085795,2026-10-17,17,Ahmedabad,1499.0,MERCHANT_SPIKE,New merchant spike
+T0085799,2026-10-17,17,Indore,1499.0,MERCHANT_SPIKE,New merchant spike
+T0085887,2026-10-17,17,Hyderabad,1999.0,MERCHANT_SPIKE,New merchant spike
+T0085888,2026-10-17,17,Mumbai,4999.0,MERCHANT_SPIKE,New merchant spike
+T0085919,2026-10-17,18,Hyderabad,2499.0,MERCHANT_SPIKE,New merchant spike
+T0085942,2026-10-17,18,Pune,3999.0,MERCHANT_SPIKE,New merchant spike
+T0085958,2026-10-17,18,Lucknow,4999.0,MERCHANT_SPIKE,New merchant spike
+T0086098,2026-10-17,20,Chennai,2499.0,MERCHANT_SPIKE,New merchant spike
+T0086110,2026-10-17,20,Ahmedabad,1999.0,MERCHANT_SPIKE,New merchant spike
+T0086127,2026-10-17,20,Lucknow,14999.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0086127,2026-10-17,20,Lucknow,14999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0086127,2026-10-17,20,Lucknow,14999.0,COLLECT_NEW_PAYEE,Collect request from stranger
+T0086165,2026-10-17,21,Pune,1999.0,MERCHANT_SPIKE,New merchant spike
+T0086171,2026-10-17,21,Jaipur,4999.0,MERCHANT_SPIKE,New merchant spike
+T0086228,2026-10-17,23,Indore,999.0,MERCHANT_SPIKE,New merchant spike
+T0086261,2026-10-18,0,Lucknow,1999.0,MERCHANT_SPIKE,New merchant spike
+T0086291,2026-10-18,1,Mumbai,2499.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0086291,2026-10-18,1,Mumbai,2499.0,MERCHANT_SPIKE,New merchant spike
+T0086300,2026-10-18,2,Chennai,999.0,MERCHANT_SPIKE,New merchant spike
+T0086315,2026-10-18,3,Kochi,999.0,MERCHANT_SPIKE,New merchant spike
+T0086344,2026-10-18,5,Lucknow,999.0,MERCHANT_SPIKE,New merchant spike
+T0086739,2026-10-18,12,Mumbai,3999.0,MERCHANT_SPIKE,New merchant spike
+T0086859,2026-10-18,13,Lucknow,4999.0,MERCHANT_SPIKE,New merchant spike
+T0086995,2026-10-18,13,Bengaluru,1999.0,MERCHANT_SPIKE,New merchant spike
+T0087001,2026-10-18,13,Indore,23689.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0087125,2026-10-18,14,Ahmedabad,2499.0,MERCHANT_SPIKE,New merchant spike
+T0087314,2026-10-18,15,Kochi,6530.0,COLLECT_NEW_PAYEE,Collect request from stranger
+T0087545,2026-10-18,16,Indore,3999.0,MERCHANT_SPIKE,New merchant spike
+T0087848,2026-10-18,19,Hyderabad,999.0,MERCHANT_SPIKE,New merchant spike
+T0087922,2026-10-18,20,Pune,2499.0,MERCHANT_SPIKE,New merchant spike
+T0087929,2026-10-18,20,Bengaluru,2499.0,MERCHANT_SPIKE,New merchant spike
+T0087966,2026-10-18,20,Kochi,1499.0,MERCHANT_SPIKE,New merchant spike
+T0088028,2026-10-18,21,Bengaluru,3999.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0088028,2026-10-18,21,Bengaluru,3999.0,MERCHANT_SPIKE,New merchant spike
+T0088083,2026-10-18,23,Chennai,1999.0,MERCHANT_SPIKE,New merchant spike
+T0088121,2026-10-19,0,Bengaluru,3999.0,MERCHANT_SPIKE,New merchant spike
+T0088145,2026-10-19,1,Jaipur,1999.0,MERCHANT_SPIKE,New merchant spike
+T0088170,2026-10-19,2,Bengaluru,3999.0,MERCHANT_SPIKE,New merchant spike
+T0088172,2026-10-19,2,Indore,3999.0,MERCHANT_SPIKE,New merchant spike
+T0091149,2026-10-20,16,Bengaluru,19999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0091149,2026-10-20,16,Bengaluru,19999.0,TEST_THEN_BIG,"Test payment, then large"
+T0091162,2026-10-20,16,Bengaluru,38999.0,VELOCITY,Payment burst
+T0091162,2026-10-20,16,Bengaluru,38999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0092857,2026-10-21,16,Bengaluru,34227.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0092857,2026-10-21,16,Bengaluru,34227.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0092857,2026-10-21,16,Bengaluru,34227.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0092863,2026-10-21,16,Bengaluru,35908.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0092863,2026-10-21,16,Bengaluru,35908.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0092863,2026-10-21,16,Bengaluru,35908.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0092872,2026-10-21,16,Bengaluru,4289.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0092872,2026-10-21,16,Bengaluru,4289.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0092879,2026-10-21,16,Bengaluru,13319.0,VELOCITY,Payment burst
+T0092879,2026-10-21,16,Bengaluru,13319.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0092879,2026-10-21,16,Bengaluru,13319.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0092881,2026-10-21,16,Bengaluru,18427.0,VELOCITY,Payment burst
+T0092881,2026-10-21,16,Bengaluru,18427.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0092881,2026-10-21,16,Bengaluru,18427.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0095368,2026-10-23,6,Chennai,49999.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0095368,2026-10-23,6,Chennai,49999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0095368,2026-10-23,6,Chennai,49999.0,COLLECT_NEW_PAYEE,Collect request from stranger
+T0095375,2026-10-23,6,Chennai,2999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0098692,2026-10-24,20,Delhi,14999.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0098692,2026-10-24,20,Delhi,14999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0098692,2026-10-24,20,Delhi,14999.0,COLLECT_NEW_PAYEE,Collect request from stranger
+T0098716,2026-10-24,20,Delhi,9999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0099324,2026-10-25,12,Hyderabad,24999.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0099324,2026-10-25,12,Hyderabad,24999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0099324,2026-10-25,12,Hyderabad,24999.0,COLLECT_NEW_PAYEE,Collect request from stranger
+T0100405,2026-10-25,19,Kochi,4999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0100405,2026-10-25,19,Kochi,4999.0,COLLECT_NEW_PAYEE,Collect request from stranger
+T0100433,2026-10-25,19,Kochi,9999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0100712,2026-10-26,4,Mumbai,31360.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0100712,2026-10-26,4,Mumbai,31360.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0100712,2026-10-26,4,Mumbai,31360.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0100712,2026-10-26,4,Mumbai,31360.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0100713,2026-10-26,4,Mumbai,35187.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0100713,2026-10-26,4,Mumbai,35187.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0100713,2026-10-26,4,Mumbai,35187.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0100713,2026-10-26,4,Mumbai,35187.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0100714,2026-10-26,4,Mumbai,10240.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0100714,2026-10-26,4,Mumbai,10240.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0100714,2026-10-26,4,Mumbai,10240.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0100714,2026-10-26,4,Mumbai,10240.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0100716,2026-10-26,4,Mumbai,42348.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0100716,2026-10-26,4,Mumbai,42348.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0100716,2026-10-26,4,Mumbai,42348.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0100717,2026-10-26,4,Mumbai,47668.0,VELOCITY,Payment burst
+T0100717,2026-10-26,4,Mumbai,47668.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0100717,2026-10-26,4,Mumbai,47668.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0100717,2026-10-26,4,Mumbai,47668.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0102303,2026-10-26,20,Indore,2896.0,COLLECT_NEW_PAYEE,Collect request from stranger
+T0102445,2026-10-26,23,Delhi,3307.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0105837,2026-10-28,20,Kochi,5000.0,MULE_INFLOW,Many new senders
+T0105851,2026-10-28,20,Indore,10000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0105851,2026-10-28,20,Indore,10000.0,MULE_INFLOW,Many new senders
+T0105856,2026-10-28,20,Lucknow,5000.0,MULE_INFLOW,Many new senders
+T0105886,2026-10-28,20,Delhi,12000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0105886,2026-10-28,20,Delhi,12000.0,MULE_INFLOW,Many new senders
+T0105917,2026-10-28,21,Delhi,49000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0105917,2026-10-28,21,Delhi,49000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0105917,2026-10-28,21,Delhi,49000.0,MULE_PASSTHROUGH,"Money in, money out"
+T0105922,2026-10-28,21,Delhi,9000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0106047,2026-10-29,2,Bengaluru,39469.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0106047,2026-10-29,2,Bengaluru,39469.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0106047,2026-10-29,2,Bengaluru,39469.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0106047,2026-10-29,2,Bengaluru,39469.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0106049,2026-10-29,2,Bengaluru,18580.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0106049,2026-10-29,2,Bengaluru,18580.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0106049,2026-10-29,2,Bengaluru,18580.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0106050,2026-10-29,2,Bengaluru,16732.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0106050,2026-10-29,2,Bengaluru,16732.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0106050,2026-10-29,2,Bengaluru,16732.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0106051,2026-10-29,2,Bengaluru,22931.0,VELOCITY,Payment burst
+T0106051,2026-10-29,2,Bengaluru,22931.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0106051,2026-10-29,2,Bengaluru,22931.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0106051,2026-10-29,2,Bengaluru,22931.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0106052,2026-10-29,2,Bengaluru,46584.0,VELOCITY,Payment burst
+T0106052,2026-10-29,2,Bengaluru,46584.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0106052,2026-10-29,2,Bengaluru,46584.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0106052,2026-10-29,2,Bengaluru,46584.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0106053,2026-10-29,3,Bengaluru,17921.0,VELOCITY,Payment burst
+T0106053,2026-10-29,3,Bengaluru,17921.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0106053,2026-10-29,3,Bengaluru,17921.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0106053,2026-10-29,3,Bengaluru,17921.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0106057,2026-10-29,3,Mumbai,9227.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0106057,2026-10-29,3,Mumbai,9227.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0106057,2026-10-29,3,Mumbai,9227.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0106057,2026-10-29,3,Mumbai,9227.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0106058,2026-10-29,3,Mumbai,33031.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0106058,2026-10-29,3,Mumbai,33031.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0106058,2026-10-29,3,Mumbai,33031.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0106058,2026-10-29,3,Mumbai,33031.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0106059,2026-10-29,3,Mumbai,32846.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0106059,2026-10-29,3,Mumbai,32846.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0106059,2026-10-29,3,Mumbai,32846.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0106059,2026-10-29,3,Mumbai,32846.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0106059,2026-10-29,3,Mumbai,32846.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0106060,2026-10-29,3,Mumbai,14915.0,VELOCITY,Payment burst
+T0106060,2026-10-29,3,Mumbai,14915.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0106060,2026-10-29,3,Mumbai,14915.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0106060,2026-10-29,3,Mumbai,14915.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0106060,2026-10-29,3,Mumbai,14915.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0106060,2026-10-29,3,Mumbai,14915.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0106061,2026-10-29,3,Mumbai,27252.0,VELOCITY,Payment burst
+T0106061,2026-10-29,3,Mumbai,27252.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0106061,2026-10-29,3,Mumbai,27252.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0106061,2026-10-29,3,Mumbai,27252.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0106061,2026-10-29,3,Mumbai,27252.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0106063,2026-10-29,3,Mumbai,27485.0,VELOCITY,Payment burst
+T0106063,2026-10-29,3,Mumbai,27485.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0106063,2026-10-29,3,Mumbai,27485.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0106063,2026-10-29,3,Mumbai,27485.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0106063,2026-10-29,3,Mumbai,27485.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0106064,2026-10-29,3,Mumbai,14892.0,VELOCITY,Payment burst
+T0106064,2026-10-29,3,Mumbai,14892.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0106064,2026-10-29,3,Mumbai,14892.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0106064,2026-10-29,3,Mumbai,14892.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0106064,2026-10-29,3,Mumbai,14892.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0106065,2026-10-29,3,Mumbai,3705.0,VELOCITY,Payment burst
+T0106065,2026-10-29,3,Mumbai,3705.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0106065,2026-10-29,3,Mumbai,3705.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0107757,2026-10-30,0,Kochi,3281.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0107757,2026-10-30,0,Kochi,3281.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0107802,2026-10-30,4,Indore,31999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0107802,2026-10-30,4,Indore,31999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0107802,2026-10-30,4,Indore,31999.0,TEST_THEN_BIG,"Test payment, then large"
+T0107811,2026-10-30,4,Ahmedabad,14178.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0107811,2026-10-30,4,Ahmedabad,14178.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0107811,2026-10-30,4,Ahmedabad,14178.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0107811,2026-10-30,4,Ahmedabad,14178.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0107811,2026-10-30,4,Ahmedabad,14178.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0107812,2026-10-30,4,Ahmedabad,21820.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0107812,2026-10-30,4,Ahmedabad,21820.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0107812,2026-10-30,4,Ahmedabad,21820.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0107812,2026-10-30,4,Ahmedabad,21820.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0107813,2026-10-30,4,Ahmedabad,13622.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0107813,2026-10-30,4,Ahmedabad,13622.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0107813,2026-10-30,4,Ahmedabad,13622.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0107813,2026-10-30,4,Ahmedabad,13622.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0107813,2026-10-30,4,Ahmedabad,13622.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0107814,2026-10-30,4,Ahmedabad,30730.0,VELOCITY,Payment burst
+T0107814,2026-10-30,4,Ahmedabad,30730.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0107814,2026-10-30,4,Ahmedabad,30730.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0107814,2026-10-30,4,Ahmedabad,30730.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0107814,2026-10-30,4,Ahmedabad,30730.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0107906,2026-10-30,8,Jaipur,4999.0,MERCHANT_SPIKE,New merchant spike
+T0107916,2026-10-30,8,Kochi,999.0,MERCHANT_SPIKE,New merchant spike
+T0107951,2026-10-30,9,Ahmedabad,1499.0,MERCHANT_SPIKE,New merchant spike
+T0107967,2026-10-30,9,Kochi,1999.0,MERCHANT_SPIKE,New merchant spike
+T0108121,2026-10-30,11,Kochi,1499.0,MERCHANT_SPIKE,New merchant spike
+T0108504,2026-10-30,14,Chennai,1499.0,MERCHANT_SPIKE,New merchant spike
+T0108509,2026-10-30,14,Ahmedabad,18352.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0108509,2026-10-30,14,Ahmedabad,18352.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0108509,2026-10-30,14,Ahmedabad,18352.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0108509,2026-10-30,14,Ahmedabad,18352.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0108511,2026-10-30,14,Ahmedabad,34694.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0108511,2026-10-30,14,Ahmedabad,34694.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0108511,2026-10-30,14,Ahmedabad,34694.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0108520,2026-10-30,14,Ahmedabad,14891.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0108520,2026-10-30,14,Ahmedabad,14891.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0108520,2026-10-30,14,Ahmedabad,14891.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0108534,2026-10-30,14,Ahmedabad,42560.0,VELOCITY,Payment burst
+T0108534,2026-10-30,14,Ahmedabad,42560.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0108534,2026-10-30,14,Ahmedabad,42560.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0108534,2026-10-30,14,Ahmedabad,42560.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0108534,2026-10-30,14,Ahmedabad,42560.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0108539,2026-10-30,14,Ahmedabad,4999.0,MERCHANT_SPIKE,New merchant spike
+T0108751,2026-10-30,15,Chennai,1499.0,MERCHANT_SPIKE,New merchant spike
+T0108766,2026-10-30,15,Kochi,1499.0,MERCHANT_SPIKE,New merchant spike
+T0108893,2026-10-30,16,Kochi,3999.0,MERCHANT_SPIKE,New merchant spike
+T0108896,2026-10-30,16,Kochi,2499.0,MERCHANT_SPIKE,New merchant spike
+T0108901,2026-10-30,16,Lucknow,3999.0,MERCHANT_SPIKE,New merchant spike
+T0109071,2026-10-30,17,Delhi,4999.0,MERCHANT_SPIKE,New merchant spike
+T0109248,2026-10-30,19,Chennai,1999.0,MERCHANT_SPIKE,New merchant spike
+T0109297,2026-10-30,19,Lucknow,4999.0,MERCHANT_SPIKE,New merchant spike
+T0109356,2026-10-30,20,Chennai,999.0,MERCHANT_SPIKE,New merchant spike
+T0109429,2026-10-30,22,Chennai,1499.0,MERCHANT_SPIKE,New merchant spike
+T0109452,2026-10-30,23,Pune,1499.0,MERCHANT_SPIKE,New merchant spike
+T0109454,2026-10-30,23,Ahmedabad,1999.0,MERCHANT_SPIKE,New merchant spike
+T0109516,2026-10-31,0,Lucknow,999.0,MERCHANT_SPIKE,New merchant spike
+T0109526,2026-10-31,1,Bengaluru,999.0,MERCHANT_SPIKE,New merchant spike
+T0109556,2026-10-31,2,Kolkata,2499.0,MERCHANT_SPIKE,New merchant spike
+T0109557,2026-10-31,2,Jaipur,3999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0109557,2026-10-31,2,Jaipur,3999.0,MERCHANT_SPIKE,New merchant spike
+T0109570,2026-10-31,2,Lucknow,1999.0,MERCHANT_SPIKE,New merchant spike
+T0109580,2026-10-31,3,Lucknow,1499.0,MERCHANT_SPIKE,New merchant spike
+T0109585,2026-10-31,4,Chennai,4999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0109585,2026-10-31,4,Chennai,4999.0,MERCHANT_SPIKE,New merchant spike
+T0109594,2026-10-31,4,Mumbai,2499.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0109594,2026-10-31,4,Mumbai,2499.0,MERCHANT_SPIKE,New merchant spike
+T0109596,2026-10-31,5,Kochi,4999.0,MERCHANT_SPIKE,New merchant spike
+T0109662,2026-10-31,7,Chennai,999.0,MERCHANT_SPIKE,New merchant spike
+T0109676,2026-10-31,8,Lucknow,4999.0,MERCHANT_SPIKE,New merchant spike
+T0109687,2026-10-31,8,Mumbai,1999.0,MERCHANT_SPIKE,New merchant spike
+T0109712,2026-10-31,9,Hyderabad,1499.0,MERCHANT_SPIKE,New merchant spike
+T0109866,2026-10-31,10,Ahmedabad,4999.0,MERCHANT_SPIKE,New merchant spike
+T0109906,2026-10-31,11,Lucknow,3999.0,MERCHANT_SPIKE,New merchant spike
+T0109917,2026-10-31,11,Hyderabad,999.0,MERCHANT_SPIKE,New merchant spike
+T0109951,2026-10-31,11,Lucknow,1999.0,MERCHANT_SPIKE,New merchant spike
+T0110148,2026-10-31,13,Kolkata,3999.0,MERCHANT_SPIKE,New merchant spike
+T0110245,2026-10-31,13,Hyderabad,999.0,MERCHANT_SPIKE,New merchant spike
+T0110307,2026-10-31,13,Bengaluru,3999.0,MERCHANT_SPIKE,New merchant spike
+T0110362,2026-10-31,14,Pune,1999.0,MERCHANT_SPIKE,New merchant spike
+T0110419,2026-10-31,14,Pune,1999.0,MERCHANT_SPIKE,New merchant spike
+T0110603,2026-10-31,15,Delhi,1499.0,MERCHANT_SPIKE,New merchant spike
+T0110989,2026-10-31,18,Pune,4999.0,MERCHANT_SPIKE,New merchant spike
+T0111137,2026-10-31,19,Mumbai,4999.0,MERCHANT_SPIKE,New merchant spike
+T0111169,2026-10-31,20,Indore,51999.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0111169,2026-10-31,20,Indore,51999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0111169,2026-10-31,20,Indore,51999.0,TEST_THEN_BIG,"Test payment, then large"
+T0111173,2026-10-31,20,Indore,42999.0,VELOCITY,Payment burst
+T0111173,2026-10-31,20,Indore,42999.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0111173,2026-10-31,20,Indore,42999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0111220,2026-10-31,21,Bengaluru,3999.0,MERCHANT_SPIKE,New merchant spike
+T0111258,2026-10-31,22,Pune,3999.0,MERCHANT_SPIKE,New merchant spike
+T0111266,2026-10-31,22,Pune,1999.0,MERCHANT_SPIKE,New merchant spike
+T0111307,2026-10-31,23,Lucknow,1999.0,MERCHANT_SPIKE,New merchant spike
+T0111311,2026-10-31,23,Mumbai,3999.0,MERCHANT_SPIKE,New merchant spike
+T0111335,2026-11-01,0,Hyderabad,49999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0111335,2026-11-01,0,Hyderabad,49999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0111335,2026-11-01,0,Hyderabad,49999.0,TEST_THEN_BIG,"Test payment, then large"
+T0111356,2026-11-01,0,Lucknow,999.0,MERCHANT_SPIKE,New merchant spike
+T0111370,2026-11-01,1,Jaipur,4999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0111370,2026-11-01,1,Jaipur,4999.0,MERCHANT_SPIKE,New merchant spike
+T0111401,2026-11-01,2,Bengaluru,1499.0,MERCHANT_SPIKE,New merchant spike
+T0111417,2026-11-01,3,Lucknow,36003.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0111417,2026-11-01,3,Lucknow,36003.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0111417,2026-11-01,3,Lucknow,36003.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0111417,2026-11-01,3,Lucknow,36003.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0111418,2026-11-01,3,Lucknow,34986.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0111418,2026-11-01,3,Lucknow,34986.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0111418,2026-11-01,3,Lucknow,34986.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0111418,2026-11-01,3,Lucknow,34986.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0111420,2026-11-01,3,Lucknow,32887.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0111420,2026-11-01,3,Lucknow,32887.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0111420,2026-11-01,3,Lucknow,32887.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0111424,2026-11-01,3,Lucknow,33203.0,VELOCITY,Payment burst
+T0111424,2026-11-01,3,Lucknow,33203.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0111424,2026-11-01,3,Lucknow,33203.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0111424,2026-11-01,3,Lucknow,33203.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0111425,2026-11-01,4,Lucknow,41368.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0111425,2026-11-01,4,Lucknow,41368.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0111425,2026-11-01,4,Lucknow,41368.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0111425,2026-11-01,4,Lucknow,41368.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0111426,2026-11-01,4,Lucknow,28422.0,VELOCITY,Payment burst
+T0111426,2026-11-01,4,Lucknow,28422.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0111426,2026-11-01,4,Lucknow,28422.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0111426,2026-11-01,4,Lucknow,28422.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0111428,2026-11-01,4,Lucknow,8575.0,VELOCITY,Payment burst
+T0111428,2026-11-01,4,Lucknow,8575.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0111431,2026-11-01,4,Indore,3999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0111431,2026-11-01,4,Indore,3999.0,MERCHANT_SPIKE,New merchant spike
+T0113732,2026-11-01,23,Hyderabad,4999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0113732,2026-11-01,23,Hyderabad,4999.0,COLLECT_NEW_PAYEE,Collect request from stranger
+T0113739,2026-11-01,23,Hyderabad,2999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0116055,2026-11-02,20,Ahmedabad,40631.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0116055,2026-11-02,20,Ahmedabad,40631.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0116055,2026-11-02,20,Ahmedabad,40631.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0116060,2026-11-02,20,Ahmedabad,46986.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0116060,2026-11-02,20,Ahmedabad,46986.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0116068,2026-11-02,20,Ahmedabad,24078.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0116068,2026-11-02,20,Ahmedabad,24078.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0116068,2026-11-02,20,Ahmedabad,24078.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0116075,2026-11-02,20,Ahmedabad,47722.0,VELOCITY,Payment burst
+T0116075,2026-11-02,20,Ahmedabad,47722.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0116075,2026-11-02,20,Ahmedabad,47722.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0116082,2026-11-02,20,Ahmedabad,22328.0,VELOCITY,Payment burst
+T0116082,2026-11-02,20,Ahmedabad,22328.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0116082,2026-11-02,20,Ahmedabad,22328.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0116082,2026-11-02,20,Ahmedabad,22328.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0116088,2026-11-02,20,Ahmedabad,8090.0,VELOCITY,Payment burst
+T0116088,2026-11-02,20,Ahmedabad,8090.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0116088,2026-11-02,20,Ahmedabad,8090.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0116406,2026-11-03,7,Kolkata,8581.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0116406,2026-11-03,7,Kolkata,8581.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0116409,2026-11-03,7,Kolkata,9715.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0116409,2026-11-03,7,Kolkata,9715.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0116412,2026-11-03,7,Kolkata,44796.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0116412,2026-11-03,7,Kolkata,44796.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0116412,2026-11-03,7,Kolkata,44796.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0116413,2026-11-03,7,Kolkata,32122.0,VELOCITY,Payment burst
+T0116413,2026-11-03,7,Kolkata,32122.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0116413,2026-11-03,7,Kolkata,32122.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0116414,2026-11-03,7,Kolkata,4081.0,VELOCITY,Payment burst
+T0116414,2026-11-03,7,Kolkata,4081.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0116414,2026-11-03,7,Kolkata,4081.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0116415,2026-11-03,7,Kolkata,7672.0,VELOCITY,Payment burst
+T0116415,2026-11-03,7,Kolkata,7672.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0116415,2026-11-03,7,Kolkata,7672.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0116663,2026-11-03,11,Kochi,12000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0116663,2026-11-03,11,Kochi,12000.0,MULE_INFLOW,Many new senders
+T0116705,2026-11-03,11,Pune,13000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0116705,2026-11-03,11,Pune,13000.0,MULE_INFLOW,Many new senders
+T0116768,2026-11-03,11,Jaipur,9000.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0116768,2026-11-03,11,Jaipur,9000.0,MULE_INFLOW,Many new senders
+T0116817,2026-11-03,12,Jaipur,14000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0116817,2026-11-03,12,Jaipur,14000.0,MULE_INFLOW,Many new senders
+T0116919,2026-11-03,12,Chennai,8000.0,MULE_INFLOW,Many new senders
+T0116992,2026-11-03,13,Lucknow,12000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0116992,2026-11-03,13,Lucknow,12000.0,MULE_INFLOW,Many new senders
+T0117113,2026-11-03,14,Kochi,5000.0,MULE_INFLOW,Many new senders
+T0117225,2026-11-03,14,Indore,48000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0117225,2026-11-03,14,Indore,48000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0117225,2026-11-03,14,Indore,48000.0,MULE_PASSTHROUGH,"Money in, money out"
+T0117239,2026-11-03,14,Indore,46000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0118270,2026-11-04,6,Pune,8000.0,MULE_INFLOW,Many new senders
+T0118274,2026-11-04,6,Delhi,13000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0118274,2026-11-04,6,Delhi,13000.0,MULE_INFLOW,Many new senders
+T0118288,2026-11-04,7,Lucknow,3000.0,MULE_INFLOW,Many new senders
+T0118307,2026-11-04,7,Lucknow,2000.0,MULE_INFLOW,Many new senders
+T0118325,2026-11-04,8,Indore,11000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0118325,2026-11-04,8,Indore,11000.0,MULE_INFLOW,Many new senders
+T0118345,2026-11-04,8,Lucknow,4000.0,MULE_INFLOW,Many new senders
+T0118379,2026-11-04,9,Indore,5000.0,MULE_INFLOW,Many new senders
+T0118423,2026-11-04,9,Jaipur,4000.0,MULE_INFLOW,Many new senders
+T0118464,2026-11-04,10,Chennai,5000.0,MULE_INFLOW,Many new senders
+T0118522,2026-11-04,10,Jaipur,5000.0,MULE_INFLOW,Many new senders
+T0118558,2026-11-04,10,Kolkata,35000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0118558,2026-11-04,10,Kolkata,35000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0118558,2026-11-04,10,Kolkata,35000.0,MULE_PASSTHROUGH,"Money in, money out"
+T0118566,2026-11-04,11,Kolkata,35000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0118584,2026-11-04,11,Kolkata,24000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0118678,2026-11-04,11,Bengaluru,4597.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0118704,2026-11-04,11,Chennai,12354.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0120488,2026-11-05,3,Delhi,14542.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0120488,2026-11-05,3,Delhi,14542.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0120488,2026-11-05,3,Delhi,14542.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0120488,2026-11-05,3,Delhi,14542.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0120488,2026-11-05,3,Delhi,14542.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0120490,2026-11-05,3,Delhi,15885.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0120490,2026-11-05,3,Delhi,15885.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0120490,2026-11-05,3,Delhi,15885.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0120490,2026-11-05,3,Delhi,15885.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0120491,2026-11-05,3,Delhi,46933.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0120491,2026-11-05,3,Delhi,46933.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0120491,2026-11-05,3,Delhi,46933.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0120491,2026-11-05,3,Delhi,46933.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0120491,2026-11-05,3,Delhi,46933.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0120492,2026-11-05,3,Delhi,45862.0,VELOCITY,Payment burst
+T0120492,2026-11-05,3,Delhi,45862.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0120492,2026-11-05,3,Delhi,45862.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0120492,2026-11-05,3,Delhi,45862.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0120492,2026-11-05,3,Delhi,45862.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0120493,2026-11-05,3,Delhi,45046.0,VELOCITY,Payment burst
+T0120493,2026-11-05,3,Delhi,45046.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0120493,2026-11-05,3,Delhi,45046.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0120493,2026-11-05,3,Delhi,45046.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0120493,2026-11-05,3,Delhi,45046.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0123379,2026-11-06,6,Lucknow,10000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0123379,2026-11-06,6,Lucknow,10000.0,MULE_INFLOW,Many new senders
+T0123399,2026-11-06,7,Pune,4000.0,MULE_INFLOW,Many new senders
+T0123422,2026-11-06,7,Kochi,12000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0123422,2026-11-06,7,Kochi,12000.0,MULE_INFLOW,Many new senders
+T0123454,2026-11-06,8,Ahmedabad,2000.0,MULE_INFLOW,Many new senders
+T0123484,2026-11-06,8,Jaipur,7000.0,MULE_INFLOW,Many new senders
+T0123506,2026-11-06,8,Chennai,32000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0123506,2026-11-06,8,Chennai,32000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0123506,2026-11-06,8,Chennai,32000.0,MULE_PASSTHROUGH,"Money in, money out"
+T0123509,2026-11-06,8,Chennai,33000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0124701,2026-11-06,14,Kochi,4644.0,MULE_INFLOW,Many new senders
+T0124845,2026-11-06,14,Lucknow,633.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0130548,2026-11-07,20,Bengaluru,7000.0,MULE_INFLOW,Many new senders
+T0130574,2026-11-07,20,Pune,9000.0,MULE_INFLOW,Many new senders
+T0130670,2026-11-07,21,Bengaluru,8000.0,MULE_INFLOW,Many new senders
+T0130696,2026-11-07,21,Kolkata,6000.0,MULE_INFLOW,Many new senders
+T0130749,2026-11-07,22,Delhi,7000.0,MULE_INFLOW,Many new senders
+T0130775,2026-11-07,22,Jaipur,2000.0,MULE_INFLOW,Many new senders
+T0130800,2026-11-07,22,Jaipur,14000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0130800,2026-11-07,22,Jaipur,14000.0,MULE_INFLOW,Many new senders
+T0130806,2026-11-07,22,Hyderabad,13000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0130806,2026-11-07,22,Hyderabad,13000.0,MULE_INFLOW,Many new senders
+T0130842,2026-11-07,23,Jaipur,7000.0,MULE_INFLOW,Many new senders
+T0130864,2026-11-07,23,Lucknow,24000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0130864,2026-11-07,23,Lucknow,24000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0130864,2026-11-07,23,Lucknow,24000.0,MULE_PASSTHROUGH,"Money in, money out"
+T0130867,2026-11-07,23,Lucknow,47000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0130870,2026-11-07,23,Lucknow,22000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0130875,2026-11-07,23,Lucknow,10000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0130945,2026-11-08,0,Kochi,3082.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0130945,2026-11-08,0,Kochi,3082.0,COLLECT_NEW_PAYEE,Collect request from stranger
+T0131069,2026-11-08,3,Ahmedabad,37746.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0131069,2026-11-08,3,Ahmedabad,37746.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0131069,2026-11-08,3,Ahmedabad,37746.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0131069,2026-11-08,3,Ahmedabad,37746.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0131073,2026-11-08,3,Ahmedabad,27368.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0131073,2026-11-08,3,Ahmedabad,27368.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0131073,2026-11-08,3,Ahmedabad,27368.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0131077,2026-11-08,3,Ahmedabad,13535.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0131077,2026-11-08,3,Ahmedabad,13535.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0131077,2026-11-08,3,Ahmedabad,13535.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0131080,2026-11-08,3,Ahmedabad,28424.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0131080,2026-11-08,3,Ahmedabad,28424.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0131080,2026-11-08,3,Ahmedabad,28424.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0131080,2026-11-08,3,Ahmedabad,28424.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0131081,2026-11-08,3,Ahmedabad,14078.0,VELOCITY,Payment burst
+T0131081,2026-11-08,3,Ahmedabad,14078.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0131081,2026-11-08,3,Ahmedabad,14078.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0131081,2026-11-08,3,Ahmedabad,14078.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0131107,2026-11-08,4,Jaipur,23331.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0131107,2026-11-08,4,Jaipur,23331.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0131107,2026-11-08,4,Jaipur,23331.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0131107,2026-11-08,4,Jaipur,23331.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0131110,2026-11-08,4,Jaipur,6335.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0131110,2026-11-08,4,Jaipur,6335.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0131110,2026-11-08,4,Jaipur,6335.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0131113,2026-11-08,4,Jaipur,25002.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0131113,2026-11-08,4,Jaipur,25002.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0131113,2026-11-08,4,Jaipur,25002.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0134760,2026-11-08,18,Delhi,10507.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0138047,2026-11-09,15,Lucknow,5454.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0138069,2026-11-09,15,Lucknow,16722.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0138069,2026-11-09,15,Lucknow,16722.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0138069,2026-11-09,15,Lucknow,16722.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0138096,2026-11-09,15,Lucknow,33019.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0138096,2026-11-09,15,Lucknow,33019.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0138108,2026-11-09,15,Lucknow,41835.0,VELOCITY,Payment burst
+T0138108,2026-11-09,15,Lucknow,41835.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0138108,2026-11-09,15,Lucknow,41835.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0138124,2026-11-09,15,Lucknow,37062.0,VELOCITY,Payment burst
+T0138124,2026-11-09,15,Lucknow,37062.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0138124,2026-11-09,15,Lucknow,37062.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0138142,2026-11-09,15,Lucknow,42952.0,VELOCITY,Payment burst
+T0138142,2026-11-09,15,Lucknow,42952.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0138142,2026-11-09,15,Lucknow,42952.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0138166,2026-11-09,15,Lucknow,10966.0,VELOCITY,Payment burst
+T0138166,2026-11-09,15,Lucknow,10966.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0138166,2026-11-09,15,Lucknow,10966.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0139848,2026-11-09,22,Mumbai,8643.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0143507,2026-11-11,0,Jaipur,57937.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0143507,2026-11-11,0,Jaipur,57937.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0143551,2026-11-11,2,Pune,3051.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0143551,2026-11-11,2,Pune,3051.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0144149,2026-11-11,11,Kochi,2999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0144149,2026-11-11,11,Kochi,2999.0,COLLECT_NEW_PAYEE,Collect request from stranger
+T0144209,2026-11-11,12,Kochi,24999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0146594,2026-11-12,10,Mumbai,11271.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0147767,2026-11-12,16,Jaipur,47999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0147767,2026-11-12,16,Jaipur,47999.0,TEST_THEN_BIG,"Test payment, then large"
+T0148567,2026-11-13,2,Chennai,19783.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0148567,2026-11-13,2,Chennai,19783.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0148567,2026-11-13,2,Chennai,19783.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0148567,2026-11-13,2,Chennai,19783.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0148567,2026-11-13,2,Chennai,19783.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0148568,2026-11-13,2,Chennai,15362.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0148568,2026-11-13,2,Chennai,15362.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0148568,2026-11-13,2,Chennai,15362.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0148568,2026-11-13,2,Chennai,15362.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0148569,2026-11-13,2,Chennai,30678.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0148569,2026-11-13,2,Chennai,30678.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0148569,2026-11-13,2,Chennai,30678.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0148569,2026-11-13,2,Chennai,30678.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0148571,2026-11-13,3,Chennai,43497.0,VELOCITY,Payment burst
+T0148571,2026-11-13,3,Chennai,43497.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0148571,2026-11-13,3,Chennai,43497.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0148571,2026-11-13,3,Chennai,43497.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0148571,2026-11-13,3,Chennai,43497.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0148572,2026-11-13,3,Chennai,39723.0,VELOCITY,Payment burst
+T0148572,2026-11-13,3,Chennai,39723.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0148572,2026-11-13,3,Chennai,39723.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0148573,2026-11-13,3,Chennai,26380.0,VELOCITY,Payment burst
+T0148573,2026-11-13,3,Chennai,26380.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0148573,2026-11-13,3,Chennai,26380.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0148581,2026-11-13,4,Delhi,5604.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0148581,2026-11-13,4,Delhi,5604.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0148581,2026-11-13,4,Delhi,5604.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0148581,2026-11-13,4,Delhi,5604.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0148583,2026-11-13,4,Delhi,15865.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0148583,2026-11-13,4,Delhi,15865.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0148583,2026-11-13,4,Delhi,15865.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0148583,2026-11-13,4,Delhi,15865.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0148583,2026-11-13,4,Delhi,15865.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0148585,2026-11-13,4,Delhi,35607.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0148585,2026-11-13,4,Delhi,35607.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0148585,2026-11-13,4,Delhi,35607.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0148585,2026-11-13,4,Delhi,35607.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0148587,2026-11-13,4,Delhi,24665.0,VELOCITY,Payment burst
+T0148587,2026-11-13,4,Delhi,24665.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0148587,2026-11-13,4,Delhi,24665.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0148587,2026-11-13,4,Delhi,24665.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0148587,2026-11-13,4,Delhi,24665.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0148588,2026-11-13,4,Delhi,48106.0,VELOCITY,Payment burst
+T0148588,2026-11-13,4,Delhi,48106.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0148588,2026-11-13,4,Delhi,48106.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0148588,2026-11-13,4,Delhi,48106.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0148588,2026-11-13,4,Delhi,48106.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0149073,2026-11-13,12,Indore,7000.0,MULE_INFLOW,Many new senders
+T0149101,2026-11-13,12,Kochi,10000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0149101,2026-11-13,12,Kochi,10000.0,MULE_INFLOW,Many new senders
+T0149147,2026-11-13,13,Hyderabad,8000.0,MULE_INFLOW,Many new senders
+T0149252,2026-11-13,13,Ahmedabad,2000.0,MULE_INFLOW,Many new senders
+T0149359,2026-11-13,14,Kochi,2000.0,MULE_INFLOW,Many new senders
+T0149399,2026-11-13,14,Kolkata,12000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0149399,2026-11-13,14,Kolkata,12000.0,MULE_INFLOW,Many new senders
+T0149506,2026-11-13,14,Bengaluru,26000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0149506,2026-11-13,14,Bengaluru,26000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0149506,2026-11-13,14,Bengaluru,26000.0,MULE_PASSTHROUGH,"Money in, money out"
+T0149531,2026-11-13,15,Bengaluru,23000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0149550,2026-11-13,15,Bengaluru,11000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0149876,2026-11-13,16,Lucknow,1011.0,MULE_INFLOW,Many new senders
+T0150494,2026-11-14,1,Lucknow,7049.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0150494,2026-11-14,1,Lucknow,7049.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0150494,2026-11-14,1,Lucknow,7049.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0150496,2026-11-14,1,Lucknow,21589.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0150496,2026-11-14,1,Lucknow,21589.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0150496,2026-11-14,1,Lucknow,21589.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0150496,2026-11-14,1,Lucknow,21589.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0150497,2026-11-14,1,Lucknow,4399.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0150497,2026-11-14,1,Lucknow,4399.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0150497,2026-11-14,1,Lucknow,4399.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0150498,2026-11-14,1,Lucknow,16174.0,VELOCITY,Payment burst
+T0150498,2026-11-14,1,Lucknow,16174.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0150498,2026-11-14,1,Lucknow,16174.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0150498,2026-11-14,1,Lucknow,16174.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0150498,2026-11-14,1,Lucknow,16174.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0152030,2026-11-14,19,Kolkata,4728.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0152277,2026-11-14,23,Ahmedabad,27999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0152277,2026-11-14,23,Ahmedabad,27999.0,TEST_THEN_BIG,"Test payment, then large"
+T0152285,2026-11-14,23,Ahmedabad,40999.0,VELOCITY,Payment burst
+T0152285,2026-11-14,23,Ahmedabad,40999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0152328,2026-11-15,0,Kochi,50999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0152328,2026-11-15,0,Kochi,50999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0152328,2026-11-15,0,Kochi,50999.0,TEST_THEN_BIG,"Test payment, then large"
+T0152329,2026-11-15,0,Kochi,46999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0152329,2026-11-15,0,Kochi,46999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0152358,2026-11-15,2,Lucknow,40969.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0152358,2026-11-15,2,Lucknow,40969.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0152358,2026-11-15,2,Lucknow,40969.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0152358,2026-11-15,2,Lucknow,40969.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0152359,2026-11-15,2,Lucknow,34170.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0152359,2026-11-15,2,Lucknow,34170.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0152359,2026-11-15,2,Lucknow,34170.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0152361,2026-11-15,2,Lucknow,16139.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0152361,2026-11-15,2,Lucknow,16139.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0152361,2026-11-15,2,Lucknow,16139.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0152361,2026-11-15,2,Lucknow,16139.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0152363,2026-11-15,2,Lucknow,19363.0,VELOCITY,Payment burst
+T0152363,2026-11-15,2,Lucknow,19363.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0152363,2026-11-15,2,Lucknow,19363.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0152363,2026-11-15,2,Lucknow,19363.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0152364,2026-11-15,2,Lucknow,31204.0,VELOCITY,Payment burst
+T0152364,2026-11-15,2,Lucknow,31204.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0152364,2026-11-15,2,Lucknow,31204.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0152364,2026-11-15,2,Lucknow,31204.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0152459,2026-11-15,7,Bengaluru,51999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0152459,2026-11-15,7,Bengaluru,51999.0,TEST_THEN_BIG,"Test payment, then large"
+T0152463,2026-11-15,7,Bengaluru,13999.0,VELOCITY,Payment burst
+T0152463,2026-11-15,7,Bengaluru,13999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0154185,2026-11-16,7,Delhi,12000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0154185,2026-11-16,7,Delhi,12000.0,MULE_INFLOW,Many new senders
+T0154192,2026-11-16,7,Hyderabad,14000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0154192,2026-11-16,7,Hyderabad,14000.0,MULE_INFLOW,Many new senders
+T0154210,2026-11-16,7,Mumbai,3000.0,MULE_INFLOW,Many new senders
+T0154225,2026-11-16,8,Delhi,9000.0,MULE_INFLOW,Many new senders
+T0154236,2026-11-16,8,Ahmedabad,6000.0,MULE_INFLOW,Many new senders
+T0154254,2026-11-16,9,Kochi,13000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0154254,2026-11-16,9,Kochi,13000.0,MULE_INFLOW,Many new senders
+T0154258,2026-11-16,9,Delhi,6000.0,MULE_INFLOW,Many new senders
+T0154292,2026-11-16,9,Indore,2000.0,MULE_INFLOW,Many new senders
+T0154293,2026-11-16,9,Pune,6000.0,MULE_INFLOW,Many new senders
+T0154309,2026-11-16,9,Indore,7000.0,MULE_INFLOW,Many new senders
+T0154326,2026-11-16,10,Lucknow,6000.0,MULE_INFLOW,Many new senders
+T0154349,2026-11-16,10,Kochi,4000.0,MULE_INFLOW,Many new senders
+T0154358,2026-11-16,10,Chennai,39000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0154358,2026-11-16,10,Chennai,39000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0154358,2026-11-16,10,Chennai,39000.0,MULE_PASSTHROUGH,"Money in, money out"
+T0154362,2026-11-16,10,Chennai,48000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0154370,2026-11-16,10,Lucknow,2000.0,MULE_INFLOW,Many new senders
+T0154375,2026-11-16,10,Chennai,19000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0154433,2026-11-16,11,Pune,14000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0154433,2026-11-16,11,Pune,14000.0,MULE_INFLOW,Many new senders
+T0154497,2026-11-16,11,Bengaluru,48000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0154497,2026-11-16,11,Bengaluru,48000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0154497,2026-11-16,11,Bengaluru,48000.0,MULE_PASSTHROUGH,"Money in, money out"
+T0159277,2026-11-18,22,Kochi,3999.0,MERCHANT_SPIKE,New merchant spike
+T0159293,2026-11-18,22,Delhi,4999.0,MERCHANT_SPIKE,New merchant spike
+T0159299,2026-11-18,22,Pune,49999.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0159299,2026-11-18,22,Pune,49999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0159299,2026-11-18,22,Pune,49999.0,COLLECT_NEW_PAYEE,Collect request from stranger
+T0159308,2026-11-18,23,Pune,4999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0159311,2026-11-18,23,Ahmedabad,3999.0,MERCHANT_SPIKE,New merchant spike
+T0159350,2026-11-19,0,Indore,2499.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0159350,2026-11-19,0,Indore,2499.0,MERCHANT_SPIKE,New merchant spike
+T0159359,2026-11-19,1,Indore,1499.0,MERCHANT_SPIKE,New merchant spike
+T0159376,2026-11-19,1,Bengaluru,2499.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0159376,2026-11-19,1,Bengaluru,2499.0,MERCHANT_SPIKE,New merchant spike
+T0159396,2026-11-19,2,Hyderabad,1999.0,MERCHANT_SPIKE,New merchant spike
+T0159405,2026-11-19,4,Indore,999.0,MERCHANT_SPIKE,New merchant spike
+T0159409,2026-11-19,4,Bengaluru,2499.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0159409,2026-11-19,4,Bengaluru,2499.0,MERCHANT_SPIKE,New merchant spike
+T0159410,2026-11-19,5,Kochi,1999.0,MERCHANT_SPIKE,New merchant spike
+T0159444,2026-11-19,6,Kolkata,4999.0,MERCHANT_SPIKE,New merchant spike
+T0159453,2026-11-19,6,Kochi,1499.0,MERCHANT_SPIKE,New merchant spike
+T0159455,2026-11-19,7,Mumbai,999.0,MERCHANT_SPIKE,New merchant spike
+T0159533,2026-11-19,9,Lucknow,3999.0,MERCHANT_SPIKE,New merchant spike
+T0159546,2026-11-19,9,Mumbai,999.0,MERCHANT_SPIKE,New merchant spike
+T0159820,2026-11-19,12,Mumbai,2499.0,MERCHANT_SPIKE,New merchant spike
+T0159849,2026-11-19,12,Indore,999.0,MERCHANT_SPIKE,New merchant spike
+T0159978,2026-11-19,13,Kolkata,4999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0159978,2026-11-19,13,Kolkata,4999.0,COLLECT_NEW_PAYEE,Collect request from stranger
+T0160028,2026-11-19,13,Jaipur,2499.0,MERCHANT_SPIKE,New merchant spike
+T0160110,2026-11-19,14,Mumbai,2499.0,MERCHANT_SPIKE,New merchant spike
+T0160163,2026-11-19,14,Delhi,999.0,MERCHANT_SPIKE,New merchant spike
+T0160506,2026-11-19,16,Ahmedabad,4999.0,MERCHANT_SPIKE,New merchant spike
+T0160749,2026-11-19,17,Delhi,999.0,MERCHANT_SPIKE,New merchant spike
+T0160827,2026-11-19,18,Bengaluru,1499.0,MERCHANT_SPIKE,New merchant spike
+T0160828,2026-11-19,18,Lucknow,14999.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0160828,2026-11-19,18,Lucknow,14999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0160828,2026-11-19,18,Lucknow,14999.0,COLLECT_NEW_PAYEE,Collect request from stranger
+T0160866,2026-11-19,18,Bengaluru,1999.0,MERCHANT_SPIKE,New merchant spike
+T0160869,2026-11-19,18,Lucknow,49999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0160965,2026-11-19,19,Kochi,2499.0,MERCHANT_SPIKE,New merchant spike
+T0161040,2026-11-19,20,Mumbai,2499.0,MERCHANT_SPIKE,New merchant spike
+T0161132,2026-11-19,22,Bengaluru,999.0,MERCHANT_SPIKE,New merchant spike
+T0161145,2026-11-19,23,Hyderabad,23999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0161145,2026-11-19,23,Hyderabad,23999.0,TEST_THEN_BIG,"Test payment, then large"
+T0161164,2026-11-19,23,Indore,3999.0,MERCHANT_SPIKE,New merchant spike
+T0161231,2026-11-20,3,Lucknow,4999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0161231,2026-11-20,3,Lucknow,4999.0,MERCHANT_SPIKE,New merchant spike
+T0161273,2026-11-20,6,Chennai,4999.0,MERCHANT_SPIKE,New merchant spike
+T0161293,2026-11-20,7,Indore,999.0,MERCHANT_SPIKE,New merchant spike
+T0161487,2026-11-20,10,Pune,3999.0,MERCHANT_SPIKE,New merchant spike
+T0161564,2026-11-20,11,Pune,1999.0,MERCHANT_SPIKE,New merchant spike
+T0161654,2026-11-20,12,Bengaluru,4999.0,MERCHANT_SPIKE,New merchant spike
+T0161693,2026-11-20,12,Bengaluru,1999.0,MERCHANT_SPIKE,New merchant spike
+T0161825,2026-11-20,13,Kochi,4999.0,MERCHANT_SPIKE,New merchant spike
+T0161842,2026-11-20,13,Mumbai,4999.0,MERCHANT_SPIKE,New merchant spike
+T0161868,2026-11-20,13,Kochi,3999.0,MERCHANT_SPIKE,New merchant spike
+T0162040,2026-11-20,14,Delhi,4999.0,MERCHANT_SPIKE,New merchant spike
+T0162089,2026-11-20,14,Indore,2499.0,MERCHANT_SPIKE,New merchant spike
+T0166355,2026-11-22,19,Lucknow,14000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0166355,2026-11-22,19,Lucknow,14000.0,MULE_INFLOW,Many new senders
+T0166366,2026-11-22,20,Jaipur,13000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0166366,2026-11-22,20,Jaipur,13000.0,MULE_INFLOW,Many new senders
+T0166372,2026-11-22,20,Pune,1999.0,MERCHANT_SPIKE,New merchant spike
+T0166392,2026-11-22,20,Kochi,13000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0166392,2026-11-22,20,Kochi,13000.0,MULE_INFLOW,Many new senders
+T0166400,2026-11-22,20,Kolkata,4000.0,MULE_INFLOW,Many new senders
+T0166424,2026-11-22,21,Hyderabad,12000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0166424,2026-11-22,21,Hyderabad,12000.0,MULE_INFLOW,Many new senders
+T0166441,2026-11-22,21,Lucknow,12000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0166441,2026-11-22,21,Lucknow,12000.0,MULE_INFLOW,Many new senders
+T0166473,2026-11-22,22,Bengaluru,8000.0,MULE_INFLOW,Many new senders
+T0166483,2026-11-22,22,Jaipur,14000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0166483,2026-11-22,22,Jaipur,14000.0,MULE_INFLOW,Many new senders
+T0166493,2026-11-22,22,Indore,2000.0,MULE_INFLOW,Many new senders
+T0166505,2026-11-22,23,Delhi,6000.0,MULE_INFLOW,Many new senders
+T0166525,2026-11-22,23,Delhi,47000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0166525,2026-11-22,23,Delhi,47000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0166525,2026-11-22,23,Delhi,47000.0,MULE_PASSTHROUGH,"Money in, money out"
+T0166526,2026-11-22,23,Delhi,38000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0166528,2026-11-22,23,Delhi,38000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0166560,2026-11-23,0,Kolkata,5000.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0166560,2026-11-23,0,Kolkata,5000.0,MULE_INFLOW,Many new senders
+T0166570,2026-11-23,0,Indore,2499.0,MERCHANT_SPIKE,New merchant spike
+T0166571,2026-11-23,0,Lucknow,3999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0166571,2026-11-23,0,Lucknow,3999.0,MERCHANT_SPIKE,New merchant spike
+T0166575,2026-11-23,0,Pune,11000.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0166575,2026-11-23,0,Pune,11000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0166575,2026-11-23,0,Pune,11000.0,MULE_INFLOW,Many new senders
+T0166576,2026-11-23,1,Ahmedabad,13000.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0166576,2026-11-23,1,Ahmedabad,13000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0166576,2026-11-23,1,Ahmedabad,13000.0,MULE_INFLOW,Many new senders
+T0166579,2026-11-23,1,Kochi,6000.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0166579,2026-11-23,1,Kochi,6000.0,MULE_INFLOW,Many new senders
+T0166587,2026-11-23,1,Kolkata,7000.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0166587,2026-11-23,1,Kolkata,7000.0,MULE_INFLOW,Many new senders
+T0166594,2026-11-23,2,Kochi,4000.0,MULE_INFLOW,Many new senders
+T0166600,2026-11-23,2,Pune,4000.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0166600,2026-11-23,2,Pune,4000.0,MULE_INFLOW,Many new senders
+T0166603,2026-11-23,2,Pune,9000.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0166603,2026-11-23,2,Pune,9000.0,MULE_INFLOW,Many new senders
+T0166605,2026-11-23,2,Kolkata,3999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0166605,2026-11-23,2,Kolkata,3999.0,MERCHANT_SPIKE,New merchant spike
+T0166608,2026-11-23,2,Hyderabad,13000.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0166608,2026-11-23,2,Hyderabad,13000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0166608,2026-11-23,2,Hyderabad,13000.0,MULE_INFLOW,Many new senders
+T0166609,2026-11-23,3,Chennai,5278.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0166609,2026-11-23,3,Chennai,5278.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0166609,2026-11-23,3,Chennai,5278.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0166609,2026-11-23,3,Chennai,5278.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0166610,2026-11-23,3,Chennai,13477.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0166610,2026-11-23,3,Chennai,13477.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0166610,2026-11-23,3,Chennai,13477.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0166610,2026-11-23,3,Chennai,13477.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0166611,2026-11-23,3,Bengaluru,34000.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0166611,2026-11-23,3,Bengaluru,34000.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0166611,2026-11-23,3,Bengaluru,34000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0166611,2026-11-23,3,Bengaluru,34000.0,MULE_PASSTHROUGH,"Money in, money out"
+T0166613,2026-11-23,3,Chennai,34615.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0166613,2026-11-23,3,Chennai,34615.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0166613,2026-11-23,3,Chennai,34615.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0166613,2026-11-23,3,Chennai,34615.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0166613,2026-11-23,3,Chennai,34615.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0166614,2026-11-23,3,Chennai,14107.0,VELOCITY,Payment burst
+T0166614,2026-11-23,3,Chennai,14107.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0166614,2026-11-23,3,Chennai,14107.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0166614,2026-11-23,3,Chennai,14107.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0166614,2026-11-23,3,Chennai,14107.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0166614,2026-11-23,3,Chennai,14107.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0166615,2026-11-23,3,Chennai,43408.0,VELOCITY,Payment burst
+T0166615,2026-11-23,3,Chennai,43408.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0166615,2026-11-23,3,Chennai,43408.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0166615,2026-11-23,3,Chennai,43408.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0166615,2026-11-23,3,Chennai,43408.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0166616,2026-11-23,3,Bengaluru,45000.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0166616,2026-11-23,3,Bengaluru,45000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0166617,2026-11-23,3,Chennai,33814.0,VELOCITY,Payment burst
+T0166617,2026-11-23,3,Chennai,33814.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0166617,2026-11-23,3,Chennai,33814.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0166617,2026-11-23,3,Chennai,33814.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0166617,2026-11-23,3,Chennai,33814.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0166618,2026-11-23,3,Chennai,557.0,VELOCITY,Payment burst
+T0166620,2026-11-23,3,Bengaluru,24000.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0166620,2026-11-23,3,Bengaluru,24000.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0166631,2026-11-23,4,Jaipur,999.0,MERCHANT_SPIKE,New merchant spike
+T0166642,2026-11-23,5,Kochi,1499.0,MERCHANT_SPIKE,New merchant spike
+T0166647,2026-11-23,5,Mumbai,4999.0,MERCHANT_SPIKE,New merchant spike
+T0166687,2026-11-23,7,Indore,2499.0,MERCHANT_SPIKE,New merchant spike
+T0166748,2026-11-23,9,Jaipur,14999.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0166748,2026-11-23,9,Jaipur,14999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0166748,2026-11-23,9,Jaipur,14999.0,COLLECT_NEW_PAYEE,Collect request from stranger
+T0166771,2026-11-23,9,Jaipur,2499.0,MERCHANT_SPIKE,New merchant spike
+T0166782,2026-11-23,9,Pune,999.0,MERCHANT_SPIKE,New merchant spike
+T0166817,2026-11-23,10,Mumbai,4999.0,MERCHANT_SPIKE,New merchant spike
+T0166818,2026-11-23,10,Mumbai,2499.0,MERCHANT_SPIKE,New merchant spike
+T0166859,2026-11-23,10,Kolkata,999.0,MERCHANT_SPIKE,New merchant spike
+T0166916,2026-11-23,11,Hyderabad,14999.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0166916,2026-11-23,11,Hyderabad,14999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0166916,2026-11-23,11,Hyderabad,14999.0,COLLECT_NEW_PAYEE,Collect request from stranger
+T0166924,2026-11-23,11,Kochi,2499.0,MERCHANT_SPIKE,New merchant spike
+T0166947,2026-11-23,11,Bengaluru,999.0,MERCHANT_SPIKE,New merchant spike
+T0166954,2026-11-23,11,Ahmedabad,1999.0,MERCHANT_SPIKE,New merchant spike
+T0166966,2026-11-23,11,Hyderabad,9999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0167485,2026-11-23,15,Chennai,2499.0,MERCHANT_SPIKE,New merchant spike
+T0167926,2026-11-23,17,Pune,1999.0,MERCHANT_SPIKE,New merchant spike
+T0168052,2026-11-23,19,Jaipur,1499.0,MERCHANT_SPIKE,New merchant spike
+T0168100,2026-11-23,19,Jaipur,2499.0,MERCHANT_SPIKE,New merchant spike
+T0168162,2026-11-23,20,Jaipur,2499.0,MERCHANT_SPIKE,New merchant spike
+T0168257,2026-11-23,23,Hyderabad,1499.0,MERCHANT_SPIKE,New merchant spike
+T0168304,2026-11-24,0,Kochi,2499.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0168304,2026-11-24,0,Kochi,2499.0,MERCHANT_SPIKE,New merchant spike
+T0168354,2026-11-24,3,Lucknow,3999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0168354,2026-11-24,3,Lucknow,3999.0,MERCHANT_SPIKE,New merchant spike
+T0168359,2026-11-24,4,Jaipur,2499.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0168359,2026-11-24,4,Jaipur,2499.0,MERCHANT_SPIKE,New merchant spike
+T0168363,2026-11-24,4,Pune,6636.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0168363,2026-11-24,4,Pune,6636.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0168363,2026-11-24,4,Pune,6636.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0168363,2026-11-24,4,Pune,6636.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0168364,2026-11-24,4,Pune,14437.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0168364,2026-11-24,4,Pune,14437.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0168364,2026-11-24,4,Pune,14437.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0168364,2026-11-24,4,Pune,14437.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0168365,2026-11-24,4,Pune,34470.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0168365,2026-11-24,4,Pune,34470.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0168365,2026-11-24,4,Pune,34470.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0168365,2026-11-24,4,Pune,34470.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0168365,2026-11-24,4,Pune,34470.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0168367,2026-11-24,4,Pune,10178.0,VELOCITY,Payment burst
+T0168367,2026-11-24,4,Pune,10178.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0168367,2026-11-24,4,Pune,10178.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0168367,2026-11-24,4,Pune,10178.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0168367,2026-11-24,4,Pune,10178.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0168369,2026-11-24,4,Pune,6954.0,VELOCITY,Payment burst
+T0168369,2026-11-24,4,Pune,6954.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0168369,2026-11-24,4,Pune,6954.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0168369,2026-11-24,4,Pune,6954.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0168369,2026-11-24,4,Pune,6954.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0168370,2026-11-24,5,Pune,24520.0,VELOCITY,Payment burst
+T0168370,2026-11-24,5,Pune,24520.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0168370,2026-11-24,5,Pune,24520.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0168370,2026-11-24,5,Pune,24520.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0168371,2026-11-24,5,Pune,10778.0,VELOCITY,Payment burst
+T0168371,2026-11-24,5,Pune,10778.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0168371,2026-11-24,5,Pune,10778.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0168371,2026-11-24,5,Pune,10778.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0170015,2026-11-24,21,Kochi,12438.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0170015,2026-11-24,21,Kochi,12438.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0170015,2026-11-24,21,Kochi,12438.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0170015,2026-11-24,21,Kochi,12438.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0170016,2026-11-24,21,Kochi,7691.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0170016,2026-11-24,21,Kochi,7691.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0170016,2026-11-24,21,Kochi,7691.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0170017,2026-11-24,21,Kochi,43873.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0170017,2026-11-24,21,Kochi,43873.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0170017,2026-11-24,21,Kochi,43873.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0170017,2026-11-24,21,Kochi,43873.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0170019,2026-11-24,21,Kochi,17072.0,VELOCITY,Payment burst
+T0170019,2026-11-24,21,Kochi,17072.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0170019,2026-11-24,21,Kochi,17072.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0170019,2026-11-24,21,Kochi,17072.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0170022,2026-11-24,21,Kochi,3881.0,VELOCITY,Payment burst
+T0170022,2026-11-24,21,Kochi,3881.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0170022,2026-11-24,21,Kochi,3881.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0170022,2026-11-24,21,Kochi,3881.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0170028,2026-11-24,21,Kochi,29469.0,VELOCITY,Payment burst
+T0170028,2026-11-24,21,Kochi,29469.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0170028,2026-11-24,21,Kochi,29469.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0170028,2026-11-24,21,Kochi,29469.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0170029,2026-11-24,21,Kochi,4708.0,VELOCITY,Payment burst
+T0170029,2026-11-24,21,Kochi,4708.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0170029,2026-11-24,21,Kochi,4708.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0170029,2026-11-24,21,Kochi,4708.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0170030,2026-11-24,21,Kochi,47902.0,VELOCITY,Payment burst
+T0170030,2026-11-24,21,Kochi,47902.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0170030,2026-11-24,21,Kochi,47902.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0170030,2026-11-24,21,Kochi,47902.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0170144,2026-11-25,0,Kochi,18496.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0170144,2026-11-25,0,Kochi,18496.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0170144,2026-11-25,0,Kochi,18496.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0170144,2026-11-25,0,Kochi,18496.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0170144,2026-11-25,0,Kochi,18496.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0170145,2026-11-25,0,Kochi,17430.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0170145,2026-11-25,0,Kochi,17430.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0170145,2026-11-25,0,Kochi,17430.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0170145,2026-11-25,0,Kochi,17430.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0170146,2026-11-25,0,Kochi,19450.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0170146,2026-11-25,0,Kochi,19450.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0170146,2026-11-25,0,Kochi,19450.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0170146,2026-11-25,0,Kochi,19450.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0170146,2026-11-25,0,Kochi,19450.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0170148,2026-11-25,0,Kochi,28603.0,VELOCITY,Payment burst
+T0170148,2026-11-25,0,Kochi,28603.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0170148,2026-11-25,0,Kochi,28603.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0170148,2026-11-25,0,Kochi,28603.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0170148,2026-11-25,0,Kochi,28603.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0170152,2026-11-25,0,Kochi,15999.0,VELOCITY,Payment burst
+T0170152,2026-11-25,0,Kochi,15999.0,FAILED_PIN_NEW_DEVICE,Failed PIN on new device
+T0170152,2026-11-25,0,Kochi,15999.0,NEW_DEVICE_HIGH,"New device, high amount"
+T0170152,2026-11-25,0,Kochi,15999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0170152,2026-11-25,0,Kochi,15999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0170803,2026-11-25,13,Chennai,12544.0,NEW_PAYEE_HIGH,Large payment to new payee
+T0171747,2026-11-25,20,Mumbai,2499.0,MERCHANT_SPIKE,New merchant spike
+T0171904,2026-11-26,0,Pune,999.0,MERCHANT_SPIKE,New merchant spike
+T0171946,2026-11-26,3,Bengaluru,2499.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0171946,2026-11-26,3,Bengaluru,2499.0,MERCHANT_SPIKE,New merchant spike
+T0171947,2026-11-26,3,Pune,1499.0,MERCHANT_SPIKE,New merchant spike
+T0171948,2026-11-26,4,Hyderabad,2499.0,MERCHANT_SPIKE,New merchant spike
+T0171984,2026-11-26,6,Hyderabad,1499.0,MERCHANT_SPIKE,New merchant spike
+T0171987,2026-11-26,6,Hyderabad,1999.0,MERCHANT_SPIKE,New merchant spike
+T0172005,2026-11-26,7,Delhi,1499.0,MERCHANT_SPIKE,New merchant spike
+T0172007,2026-11-26,7,Chennai,999.0,MERCHANT_SPIKE,New merchant spike
+T0172010,2026-11-26,7,Jaipur,999.0,MERCHANT_SPIKE,New merchant spike
+T0172094,2026-11-26,9,Chennai,1499.0,MERCHANT_SPIKE,New merchant spike
+T0172145,2026-11-26,10,Ahmedabad,1499.0,MERCHANT_SPIKE,New merchant spike
+T0172177,2026-11-26,10,Chennai,4999.0,MERCHANT_SPIKE,New merchant spike
+T0172409,2026-11-26,12,Kolkata,4999.0,MERCHANT_SPIKE,New merchant spike
+T0172431,2026-11-26,12,Hyderabad,4999.0,MERCHANT_SPIKE,New merchant spike
+T0172548,2026-11-26,13,Pune,1499.0,MERCHANT_SPIKE,New merchant spike
+T0172804,2026-11-26,14,Chennai,1999.0,MERCHANT_SPIKE,New merchant spike
+T0172822,2026-11-26,14,Lucknow,2499.0,MERCHANT_SPIKE,New merchant spike
+T0173050,2026-11-26,16,Lucknow,3999.0,MERCHANT_SPIKE,New merchant spike
+T0173225,2026-11-26,17,Bengaluru,1499.0,MERCHANT_SPIKE,New merchant spike
+T0173477,2026-11-26,19,Hyderabad,1499.0,MERCHANT_SPIKE,New merchant spike
+T0173525,2026-11-26,19,Ahmedabad,3999.0,MERCHANT_SPIKE,New merchant spike
+T0173584,2026-11-26,20,Mumbai,2499.0,MERCHANT_SPIKE,New merchant spike
+T0173625,2026-11-26,20,Delhi,1999.0,MERCHANT_SPIKE,New merchant spike
+T0173651,2026-11-26,21,Indore,2499.0,MERCHANT_SPIKE,New merchant spike
+T0173665,2026-11-26,21,Jaipur,2499.0,MERCHANT_SPIKE,New merchant spike
+T0173755,2026-11-27,0,Lucknow,4999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0173755,2026-11-27,0,Lucknow,4999.0,MERCHANT_SPIKE,New merchant spike
+T0173759,2026-11-27,0,Pune,4999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0173759,2026-11-27,0,Pune,4999.0,MERCHANT_SPIKE,New merchant spike
+T0173792,2026-11-27,2,Chennai,1999.0,MERCHANT_SPIKE,New merchant spike
+T0173806,2026-11-27,4,Indore,4999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0173806,2026-11-27,4,Indore,4999.0,MERCHANT_SPIKE,New merchant spike
+T0173809,2026-11-27,4,Kochi,4999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0173809,2026-11-27,4,Kochi,4999.0,MERCHANT_SPIKE,New merchant spike
+T0173814,2026-11-27,4,Jaipur,999.0,MERCHANT_SPIKE,New merchant spike
+T0173820,2026-11-27,4,Pune,1999.0,MERCHANT_SPIKE,New merchant spike
+T0173821,2026-11-27,4,Indore,2499.0,MERCHANT_SPIKE,New merchant spike
+T0173822,2026-11-27,4,Kochi,1999.0,MERCHANT_SPIKE,New merchant spike
+T0173826,2026-11-27,5,Ahmedabad,1499.0,MERCHANT_SPIKE,New merchant spike
+T0173829,2026-11-27,5,Jaipur,2499.0,MERCHANT_SPIKE,New merchant spike
+T0173860,2026-11-27,6,Chennai,4999.0,MERCHANT_SPIKE,New merchant spike
+T0173861,2026-11-27,6,Chennai,1499.0,MERCHANT_SPIKE,New merchant spike
+T0173867,2026-11-27,6,Kochi,2499.0,MERCHANT_SPIKE,New merchant spike
+T0173880,2026-11-27,7,Lucknow,3999.0,MERCHANT_SPIKE,New merchant spike
+T0173897,2026-11-27,8,Pune,2499.0,MERCHANT_SPIKE,New merchant spike
+T0174074,2026-11-27,10,Mumbai,1999.0,MERCHANT_SPIKE,New merchant spike
+T0174308,2026-11-27,12,Lucknow,1499.0,MERCHANT_SPIKE,New merchant spike
+T0174476,2026-11-27,13,Delhi,20999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0174476,2026-11-27,13,Delhi,20999.0,TEST_THEN_BIG,"Test payment, then large"
+T0174707,2026-11-27,14,Ahmedabad,1999.0,MERCHANT_SPIKE,New merchant spike
+T0174711,2026-11-27,14,Lucknow,1999.0,MERCHANT_SPIKE,New merchant spike
+T0174897,2026-11-27,16,Jaipur,4999.0,MERCHANT_SPIKE,New merchant spike
+T0175127,2026-11-27,17,Lucknow,39999.0,YOUNG_VPA_HIGH,Large payment to a brand-new VPA
+T0175127,2026-11-27,17,Lucknow,39999.0,TEST_THEN_BIG,"Test payment, then large"
+T0175285,2026-11-27,18,Hyderabad,1999.0,MERCHANT_SPIKE,New merchant spike
+T0175330,2026-11-27,19,Indore,2499.0,MERCHANT_SPIKE,New merchant spike
+T0175346,2026-11-27,19,Mumbai,2499.0,MERCHANT_SPIKE,New merchant spike
+T0175433,2026-11-27,20,Lucknow,999.0,MERCHANT_SPIKE,New merchant spike
+T0175547,2026-11-27,22,Indore,2499.0,MERCHANT_SPIKE,New merchant spike
+T0175576,2026-11-27,23,Kolkata,999.0,MERCHANT_SPIKE,New merchant spike
+T0175589,2026-11-27,23,Ahmedabad,999.0,MERCHANT_SPIKE,New merchant spike
+T0175616,2026-11-28,0,Delhi,1999.0,MERCHANT_SPIKE,New merchant spike
+T0175618,2026-11-28,0,Jaipur,1999.0,MERCHANT_SPIKE,New merchant spike
+T0175621,2026-11-28,0,Indore,3999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0175621,2026-11-28,0,Indore,3999.0,MERCHANT_SPIKE,New merchant spike
+T0175663,2026-11-28,2,Lucknow,2499.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0175663,2026-11-28,2,Lucknow,2499.0,MERCHANT_SPIKE,New merchant spike
+T0175668,2026-11-28,3,Chennai,2499.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0175668,2026-11-28,3,Chennai,2499.0,MERCHANT_SPIKE,New merchant spike
+T0175674,2026-11-28,3,Mumbai,1999.0,MERCHANT_SPIKE,New merchant spike
+T0175685,2026-11-28,4,Mumbai,2499.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0175685,2026-11-28,4,Mumbai,2499.0,MERCHANT_SPIKE,New merchant spike
+T0175758,2026-11-28,7,Pune,2499.0,MERCHANT_SPIKE,New merchant spike
+T0175769,2026-11-28,8,Chennai,1999.0,MERCHANT_SPIKE,New merchant spike
+T0175799,2026-11-28,9,Delhi,1999.0,MERCHANT_SPIKE,New merchant spike
+T0175861,2026-11-28,9,Bengaluru,1499.0,MERCHANT_SPIKE,New merchant spike
+T0175884,2026-11-28,10,Delhi,2499.0,MERCHANT_SPIKE,New merchant spike
+T0175935,2026-11-28,10,Chennai,3999.0,MERCHANT_SPIKE,New merchant spike
+T0175994,2026-11-28,11,Delhi,2499.0,MERCHANT_SPIKE,New merchant spike
+T0176345,2026-11-28,13,Kolkata,2499.0,MERCHANT_SPIKE,New merchant spike
+T0176389,2026-11-28,14,Jaipur,1499.0,MERCHANT_SPIKE,New merchant spike
+T0176521,2026-11-28,14,Jaipur,2499.0,MERCHANT_SPIKE,New merchant spike
+T0176656,2026-11-28,15,Ahmedabad,2499.0,MERCHANT_SPIKE,New merchant spike
+T0176677,2026-11-28,15,Chennai,999.0,MERCHANT_SPIKE,New merchant spike
+T0176837,2026-11-28,16,Hyderabad,1999.0,MERCHANT_SPIKE,New merchant spike
+T0177164,2026-11-28,18,Kochi,999.0,MERCHANT_SPIKE,New merchant spike
+T0177243,2026-11-28,19,Pune,2499.0,MERCHANT_SPIKE,New merchant spike
+T0177266,2026-11-28,19,Delhi,1999.0,MERCHANT_SPIKE,New merchant spike
+T0177274,2026-11-28,19,Hyderabad,2499.0,MERCHANT_SPIKE,New merchant spike
+T0177296,2026-11-28,20,Delhi,1999.0,MERCHANT_SPIKE,New merchant spike
+T0177314,2026-11-28,20,Indore,1999.0,MERCHANT_SPIKE,New merchant spike
+T0177371,2026-11-28,21,Indore,2499.0,MERCHANT_SPIKE,New merchant spike
+T0177373,2026-11-28,21,Kochi,999.0,MERCHANT_SPIKE,New merchant spike
+T0177421,2026-11-28,22,Lucknow,1499.0,MERCHANT_SPIKE,New merchant spike
+T0177446,2026-11-28,23,Kolkata,3999.0,MERCHANT_SPIKE,New merchant spike
+T0177462,2026-11-28,23,Hyderabad,2499.0,MERCHANT_SPIKE,New merchant spike
+T0177523,2026-11-29,2,Bengaluru,4999.0,ODD_HOUR_HIGH,"Odd hour, high amount"
+T0177523,2026-11-29,2,Bengaluru,4999.0,MERCHANT_SPIKE,New merchant spike
+T0177526,2026-11-29,2,Lucknow,2499.0,MERCHANT_SPIKE,New merchant spike
+T0177540,2026-11-29,4,Bengaluru,999.0,MERCHANT_SPIKE,New merchant spike
+T0177624,2026-11-29,8,Lucknow,999.0,MERCHANT_SPIKE,New merchant spike
+T0177659,2026-11-29,9,Chennai,4999.0,MERCHANT_SPIKE,New merchant spike
+T0177750,2026-11-29,10,Chennai,999.0,MERCHANT_SPIKE,New merchant spike
+T0177771,2026-11-29,10,Hyderabad,4999.0,MERCHANT_SPIKE,New merchant spike
+T0178093,2026-11-29,13,Lucknow,3999.0,MERCHANT_SPIKE,New merchant spike
+T0178295,2026-11-29,14,Delhi,3999.0,MERCHANT_SPIKE,New merchant spike
+T0178367,2026-11-29,14,Hyderabad,4999.0,MERCHANT_SPIKE,New merchant spike
+T0178635,2026-11-29,16,Bengaluru,4999.0,MERCHANT_SPIKE,New merchant spike
+T0178734,2026-11-29,16,Pune,2499.0,MERCHANT_SPIKE,New merchant spike
+T0178778,2026-11-29,17,Indore,1499.0,MERCHANT_SPIKE,New merchant spike
+T0179000,2026-11-29,18,Ahmedabad,1999.0,MERCHANT_SPIKE,New merchant spike
+T0179069,2026-11-29,19,Hyderabad,999.0,MERCHANT_SPIKE,New merchant spike
+T0179093,2026-11-29,19,Kolkata,1999.0,MERCHANT_SPIKE,New merchant spike
+T0179102,2026-11-29,19,Mumbai,4999.0,MERCHANT_SPIKE,New merchant spike
+T0179128,2026-11-29,19,Kolkata,1499.0,MERCHANT_SPIKE,New merchant spike
+T0179192,2026-11-29,20,Ahmedabad,2499.0,MERCHANT_SPIKE,New merchant spike
+T0179218,2026-11-29,21,Hyderabad,3999.0,MERCHANT_SPIKE,New merchant spike
+T0180501,2026-11-30,16,Indore,18482.0,NEW_DEVICE_HIGH,"New device, high amount"

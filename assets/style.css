@@ -1,0 +1,32 @@
+body { margin: 0; background: #f9f9f9; color: #191919; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.page { max-width: 1240px; margin: 0 auto; padding: 20px 24px 40px; }
+header h1 { margin: 0 0 4px; font-size: 26px; }
+.muted { color: #666666; margin: 4px 0 12px; font-size: 14px; }
+.status { font-size: 13px; color: #666666; margin: 0 0 12px; }
+.error { color: #b42318; }
+.controls { display: flex; gap: 20px; align-items: flex-end; flex-wrap: wrap; background: #fff; padding: 12px 16px; border-radius: 10px; margin-bottom: 12px; border: 1px solid #e7e7e7; }
+.controls label { display: block; font-size: 12px; color: #666666; margin-bottom: 4px; }
+.grow { flex: 1; min-width: 260px; }
+.kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 16px 0; }
+.kpi { background: #fff; border: 1px solid #e7e7e7; border-radius: 10px; padding: 12px 16px; }
+.kpi-label { font-size: 13px; color: #666666; }
+.kpi-value { font-size: 26px; font-weight: 650; margin: 2px 0; }
+.kpi-note { font-size: 12px; color: #666666; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.grid2 > div { background: #fff; border: 1px solid #e7e7e7; border-radius: 10px; padding: 4px; }
+h3 { margin: 22px 0 4px; font-size: 16px; }
+.queue { display: grid; grid-template-columns: 1.4fr 1fr; gap: 16px; margin-top: 16px; }
+.case { background: #fff; border: 1px solid #e7e7e7; border-radius: 10px; padding: 12px 16px; align-self: start; }
+.ai { background: #fff; border: 1px solid #e7e7e7; border-left: 3px solid #257de0; border-radius: 8px; padding: 8px 14px; margin-top: 12px; }
+.ask { margin-top: 16px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+.chip { border: 1px solid #d0d0d0; background: #fff; border-radius: 16px; padding: 6px 12px; cursor: pointer; font-size: 13px; }
+.chip:hover { border-color: #257de0; }
+.question { width: 100%; min-height: 70px; padding: 10px; font: inherit; border-radius: 8px; border: 1px solid #d0d0d0; box-sizing: border-box; }
+.row { display: flex; gap: 8px; margin: 8px 0; }
+.btn { border: 1px solid #d0d0d0; background: #fff; border-radius: 8px; padding: 8px 14px; cursor: pointer; font: inherit; margin-top: 8px; }
+.btn.primary { background: #257de0; border-color: #257de0; color: #fff; }
+pre { white-space: pre-wrap; background: #f4f4f4; padding: 8px; border-radius: 6px; font-size: 12px; }
+footer { margin-top: 30px; color: #666666; font-size: 12px; }
+@media (max-width: 900px) { .kpis, .grid2, .queue { grid-template-columns: 1fr; } }
+.queue-table { min-width: 0; }
