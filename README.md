@@ -7,7 +7,7 @@ An AI agent that watches UPI payments, flags suspicious ones with fraud rules an
 Built with Python, scikit-learn, Plotly Dash and Gemini (or Claude), with a Tableau Public dashboard
 for the BI view. All data is synthetic: no real people, accounts or banks.
 
-**Live app:** _add your Render link here_ &nbsp;|&nbsp; **Tableau Public dashboard:** _add link here_
+**Live app:** [upi-fraud-agent.onrender.com](https://upi-fraud-agent.onrender.com/) (free plan: the first visit can take a minute to wake up) &nbsp;|&nbsp; **Tableau Public dashboard:** _add link here_
 
 ![Overview](docs/overview.png)
 
