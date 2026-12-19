@@ -28,11 +28,13 @@ def model_name(provider: str | None = None) -> str:
     return os.getenv("CLAUDE_MODEL", DEFAULT_MODEL)
 
 
+PLACEHOLDERS = {"AIza...", "sk-ant-..."}  # the example values in .env.example
+
+
 def has_api_key(provider: str | None = None) -> bool:
     provider = provider or get_provider()
-    if provider == "gemini":
-        return bool(os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY"))
-    return bool(os.getenv("ANTHROPIC_API_KEY"))
+    names = ("GEMINI_API_KEY", "GOOGLE_API_KEY") if provider == "gemini" else ("ANTHROPIC_API_KEY",)
+    return any((os.getenv(n) or "").strip() not in ("", *PLACEHOLDERS) for n in names)
 
 
 def create_agent(data, provider: str | None = None, **kwargs):

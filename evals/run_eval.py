@@ -45,6 +45,12 @@ def answer_matches(answer: str, expected) -> bool:
     return str(expected).lower() in answer.lower()
 
 
+def friendly_error_text(error: str) -> str:
+    """Short reason for a failed API call, so a run full of errors isn't mistaken for wrong answers."""
+    first = error.strip().splitlines()[0] if error.strip() else "unknown error"
+    return first[:200]
+
+
 def detector_report(data) -> dict:
     m = data.metrics
     print(f"\nDetector, tested on {m['test_transactions']:,} payments ({m['test_period']}), "
@@ -77,9 +83,15 @@ def agent_report(data, limit: int | None, n_notes: int) -> dict:
         ok = answer_matches(answer, expected)
         rows.append({"id": q["id"], "question": q["question"], "expected": expected, "correct": ok,
                      "seconds": round(time.time() - t, 1), "answer": answer, "error": error})
-        print(f"  {q['id']}: {'PASS' if ok else 'FAIL'}  expected {expected!r}")
+        status = "PASS" if ok else ("ERROR" if error else "FAIL")
+        print(f"  {q['id']}: {status}  expected {expected!r}" + (f"  ({friendly_error_text(error)})" if error else ""))
     accuracy = sum(r["correct"] for r in rows) / len(rows)
-    print(f"Q&A accuracy: {accuracy:.0%} ({sum(r['correct'] for r in rows)}/{len(rows)})")
+    errors = sum(1 for r in rows if r["error"])
+    print(f"Q&A accuracy: {accuracy:.0%} ({sum(r['correct'] for r in rows)}/{len(rows)})"
+          + (f"  - {errors} question(s) failed with an API error, so this number is not meaningful" if errors else ""))
+    if errors == len(rows):
+        print("Every call failed. Check that GEMINI_API_KEY is your real key (not the AIza... placeholder in .env) "
+              "and that your free quota isn't used up for today: aistudio.google.com/usage")
 
     # Explanation faithfulness: every number in the AI case note must come from the case file.
     complete = make_completer(provider)
@@ -90,6 +102,7 @@ def agent_report(data, limit: int | None, n_notes: int) -> dict:
             note = explain_with_llm(case, complete)
         except Exception as exc:
             notes.append({"txn_id": txn, "error": str(exc), "faithful": False})
+            print(f"  note {txn}: ERROR  ({friendly_error_text(str(exc))})")
             continue
         allowed = numbers_in(json.dumps(case, default=str)) | {round(v, 1) for v in numbers_in(json.dumps(case, default=str))}
         allowed |= set(range(0, 25))  # small counts and hours of day

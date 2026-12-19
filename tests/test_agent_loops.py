@@ -161,6 +161,9 @@ def test_provider_switch(monkeypatch, data):
     monkeypatch.setenv("LLM_PROVIDER", "claude")
     monkeypatch.setenv("ANTHROPIC_API_KEY", "test-key")
     assert isinstance(create_agent(data), FraudAgent)
+    monkeypatch.setenv("GEMINI_API_KEY", "AIza...")  # the .env.example placeholder is not a key
+    monkeypatch.setenv("LLM_PROVIDER", "gemini")
+    assert not has_api_key()
     monkeypatch.setenv("LLM_PROVIDER", "openai")
     with pytest.raises(ValueError):
         get_provider()
