@@ -27,8 +27,17 @@ Every threshold was chosen on 15-30 Sep, so the test months were never used for 
 - Every one of the 92 fraud incidents had at least one payment flagged. Recall per payment is
   lower for "test payment then large" (41%), because the Rs 1 test payments themselves look harmless.
 
-Run `python -m evals.run_eval` to reproduce. Add `--agent` to also score the LLM: Q&A accuracy on
-8 questions with SQL-computed answers, and whether the AI case notes use only numbers from the case file.
+**The LLM agent** (Gemini 3.8 Flash, first 4 questions and 4 case notes, run on 2026-12-19):
+
+| Check | Result |
+|---|---|
+| Q&A accuracy: the answer contains the number or name that SQL computes | 100% (4/4) |
+| Case notes that use only numbers from the case file | 75% (3/4) |
+
+This is a small sample on the free Gemini tier, so treat it as a smoke test rather than a benchmark.
+
+Run `python -m evals.run_eval` to reproduce the detector numbers (they can move by a few tenths of a
+percent between library versions). Add `--agent` to score the LLM on all 8 questions and 10 case notes.
 
 ## What it does
 
