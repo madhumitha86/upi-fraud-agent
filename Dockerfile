@@ -1,4 +1,4 @@
-# For Hugging Face Spaces (Docker SDK) or any container host.
+# For any container host (Render, Fly.io, Cloud Run, ...).
 FROM python:3.12-slim
 WORKDIR /app
 COPY requirements.txt .

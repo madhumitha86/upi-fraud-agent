@@ -1,0 +1,17 @@
+# Render Blueprint: free web service for the Dash app.
+# On render.com: New > Blueprint > pick this repo > paste your GEMINI_API_KEY when asked.
+services:
+  - type: web
+    name: upi-fraud-agent
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt && python -c "from agent import load_dataset; load_dataset()"
+    startCommand: gunicorn app:server -b 0.0.0.0:$PORT --workers 1 --threads 2 --timeout 180
+    healthCheckPath: /
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: LLM_PROVIDER
+        value: gemini
+      - key: GEMINI_API_KEY
+        sync: false

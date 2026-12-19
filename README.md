@@ -7,7 +7,7 @@ An AI agent that watches UPI payments, flags suspicious ones with fraud rules an
 Built with Python, scikit-learn, Plotly Dash and Gemini (or Claude), with a Tableau Public dashboard
 for the BI view. All data is synthetic: no real people, accounts or banks.
 
-**Live app:** _add your Hugging Face Space link here_ &nbsp;|&nbsp; **Tableau Public dashboard:** _add link here_
+**Live app:** _add your Render link here_ &nbsp;|&nbsp; **Tableau Public dashboard:** _add link here_
 
 ![Overview](docs/overview.png)
 
@@ -123,12 +123,17 @@ python -m pytest -q                 # 31 tests, no API key needed
 
 To use Claude instead of Gemini, set `LLM_PROVIDER=anthropic` and `ANTHROPIC_API_KEY` in `.env`.
 
-## Deploy (free) on Hugging Face Spaces
+## Deploy (free) on Render
 
-1. Create a Space at huggingface.co/new-space and pick **Docker** (blank template).
-2. Push this repo to the Space (or connect it to GitHub). The `Dockerfile` builds the data and runs
-   the app with gunicorn on port 7860.
-3. In the Space settings, add a secret `GEMINI_API_KEY`.
+The repo has a `render.yaml` blueprint, so deploying is a few clicks:
+
+1. Sign up at render.com with your GitHub account.
+2. **New > Blueprint**, pick this repo, and paste your Gemini key when it asks for `GEMINI_API_KEY`.
+3. Wait for the first build (about 5 minutes). The app is then live at `https://upi-fraud-agent.onrender.com`
+   (or similar).
+
+On the free plan the app sleeps after 15 minutes without visitors, and the first visit after that
+takes about a minute to wake it up. A `Dockerfile` is also included for any container host.
 
 ## Tableau Public dashboard
 
